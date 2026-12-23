@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T08:47:13.871Z",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T08:47:15.366Z",
  "offers": [
   {
    "provider": "daytona",
@@ -9,7 +9,7 @@
    "usd_hr": 8.99,
    "kind": "on-demand",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "B300; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"B300\",\"onDemandPricePerHour\":8.99,\"spotPricePerHour\":5.17,\"onDemandPricePerSecond\":0.0024972222222222223,\"spotPricePerSecond\":0.001436111111111111}"
@@ -21,7 +21,7 @@
    "usd_hr": 5.17,
    "kind": "spot",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "B300; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"B300\",\"onDemandPricePerHour\":8.99,\"spotPricePerHour\":5.17,\"onDemandPricePerSecond\":0.0024972222222222223,\"spotPricePerSecond\":0.001436111111111111}"
@@ -33,7 +33,7 @@
    "usd_hr": 7.49,
    "kind": "on-demand",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "B200; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"B200\",\"onDemandPricePerHour\":7.49,\"spotPricePerHour\":4.3,\"onDemandPricePerSecond\":0.0020805555555555555,\"spotPricePerSecond\":0.0011944444444444444}"
@@ -45,7 +45,7 @@
    "usd_hr": 4.3,
    "kind": "spot",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "B200; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"B200\",\"onDemandPricePerHour\":7.49,\"spotPricePerHour\":4.3,\"onDemandPricePerSecond\":0.0020805555555555555,\"spotPricePerSecond\":0.0011944444444444444}"
@@ -57,7 +57,7 @@
    "usd_hr": 6.2,
    "kind": "on-demand",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "MI355X; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"MI355X\",\"onDemandPricePerHour\":6.2,\"spotPricePerHour\":3.56,\"onDemandPricePerSecond\":0.0017222222222222222,\"spotPricePerSecond\":0.000988888888888889}"
@@ -69,7 +69,7 @@
    "usd_hr": 3.56,
    "kind": "spot",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "MI355X; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"MI355X\",\"onDemandPricePerHour\":6.2,\"spotPricePerHour\":3.56,\"onDemandPricePerSecond\":0.0017222222222222222,\"spotPricePerSecond\":0.000988888888888889}"
@@ -81,7 +81,7 @@
    "usd_hr": 4.99,
    "kind": "on-demand",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "H200; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"H200\",\"onDemandPricePerHour\":4.99,\"spotPricePerHour\":2.87,\"onDemandPricePerSecond\":0.0013861111111111112,\"spotPricePerSecond\":0.0007972222222222222}"
@@ -93,7 +93,7 @@
    "usd_hr": 2.87,
    "kind": "spot",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "H200; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"H200\",\"onDemandPricePerHour\":4.99,\"spotPricePerHour\":2.87,\"onDemandPricePerSecond\":0.0013861111111111112,\"spotPricePerSecond\":0.0007972222222222222}"
@@ -105,7 +105,7 @@
    "usd_hr": 4.29,
    "kind": "on-demand",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "H100; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"H100\",\"onDemandPricePerHour\":4.29,\"spotPricePerHour\":2.47,\"onDemandPricePerSecond\":0.0011916666666666666,\"spotPricePerSecond\":0.0006861111111111111}"
@@ -117,7 +117,7 @@
    "usd_hr": 2.47,
    "kind": "spot",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "H100; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"H100\",\"onDemandPricePerHour\":4.29,\"spotPricePerHour\":2.47,\"onDemandPricePerSecond\":0.0011916666666666666,\"spotPricePerSecond\":0.0006861111111111111}"
@@ -129,7 +129,7 @@
    "usd_hr": 3.39,
    "kind": "on-demand",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "RTX PRO 6000; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"RTX-PRO-6000\",\"onDemandPricePerHour\":3.39,\"spotPricePerHour\":1.95,\"onDemandPricePerSecond\":0.0009416666666666667,\"spotPricePerSecond\":0.0005416666666666666}"
@@ -141,7 +141,7 @@
    "usd_hr": 1.95,
    "kind": "spot",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "RTX PRO 6000; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"RTX-PRO-6000\",\"onDemandPricePerHour\":3.39,\"spotPricePerHour\":1.95,\"onDemandPricePerSecond\":0.0009416666666666667,\"spotPricePerSecond\":0.0005416666666666666}"
@@ -153,7 +153,7 @@
    "usd_hr": 1.99,
    "kind": "on-demand",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "L40S; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"L40S\",\"onDemandPricePerHour\":1.99,\"spotPricePerHour\":1.14,\"onDemandPricePerSecond\":0.0005527777777777778,\"spotPricePerSecond\":0.00031666666666666665}"
@@ -165,7 +165,7 @@
    "usd_hr": 1.14,
    "kind": "spot",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "L40S; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"L40S\",\"onDemandPricePerHour\":1.99,\"spotPricePerHour\":1.14,\"onDemandPricePerSecond\":0.0005527777777777778,\"spotPricePerSecond\":0.00031666666666666665}"
@@ -177,7 +177,7 @@
    "usd_hr": 1.29,
    "kind": "on-demand",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "RTX 5090; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"RTX-5090\",\"onDemandPricePerHour\":1.29,\"spotPricePerHour\":0.74,\"onDemandPricePerSecond\":0.00035833333333333333,\"spotPricePerSecond\":0.00020555555555555556}"
@@ -189,7 +189,7 @@
    "usd_hr": 0.74,
    "kind": "spot",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "RTX 5090; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"RTX-5090\",\"onDemandPricePerHour\":1.29,\"spotPricePerHour\":0.74,\"onDemandPricePerSecond\":0.00035833333333333333,\"spotPricePerSecond\":0.00020555555555555556}"
@@ -201,7 +201,7 @@
    "usd_hr": 0.99,
    "kind": "on-demand",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "RTX 4090; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"RTX-4090\",\"onDemandPricePerHour\":0.99,\"spotPricePerHour\":0.57,\"onDemandPricePerSecond\":0.000275,\"spotPricePerSecond\":0.00015833333333333332}"
@@ -213,7 +213,7 @@
    "usd_hr": 0.57,
    "kind": "spot",
    "source_url": "https://billing.app.daytona.io/gpu-pricing",
-   "fetched_at": "2026-12-22T08:47:02.878790552Z",
+   "fetched_at": "2026-12-23T08:47:02.755980257Z",
    "availability": "not-reported",
    "instance": "RTX 4090; GPU rate only, CPU/memory/disk billed separately",
    "source_quote": "{\"type\":\"RTX-4090\",\"onDemandPricePerHour\":0.99,\"spotPricePerHour\":0.57,\"onDemandPricePerSecond\":0.000275,\"spotPricePerSecond\":0.00015833333333333332}"
@@ -4107,7 +4107,7 @@
    },
    "availability": "out-of-stock",
    "source_url": "https://synteq.com/api/catalog/vps",
-   "fetched_at": "2026-12-22T08:47:03.328Z",
+   "fetched_at": "2026-12-23T08:47:03.366Z",
    "instance": "nvidia-rtx-pro-4000; full passthrough GPU; setup fee not reported",
    "ram_label": "24 GB",
    "disk_label": "240 GB",
@@ -4126,7 +4126,7 @@
    },
    "availability": "out-of-stock",
    "source_url": "https://synteq.com/api/catalog/vps",
-   "fetched_at": "2026-12-22T08:47:03.328Z",
+   "fetched_at": "2026-12-23T08:47:03.366Z",
    "instance": "nvidia-rtx-pro-5000; full passthrough GPU; setup fee not reported",
    "ram_label": "60 GB",
    "disk_label": "480 GB",
@@ -4145,7 +4145,7 @@
    },
    "availability": "out-of-stock",
    "source_url": "https://synteq.com/api/catalog/vps",
-   "fetched_at": "2026-12-22T08:47:03.328Z",
+   "fetched_at": "2026-12-23T08:47:03.366Z",
    "instance": "nvidia-rtx-pro-6000; full passthrough GPU; setup fee not reported",
    "ram_label": "100 GB",
    "disk_label": "500 GB",
@@ -4164,7 +4164,7 @@
    },
    "availability": "out-of-stock",
    "source_url": "https://synteq.com/api/catalog/vps",
-   "fetched_at": "2026-12-22T08:47:03.328Z",
+   "fetched_at": "2026-12-23T08:47:03.366Z",
    "instance": "nvidia-b300; full passthrough GPU; setup fee not reported",
    "ram_label": "360 GB",
    "disk_label": "1920 GB",
@@ -4177,7 +4177,7 @@
    "usd_hr": 0.62,
    "kind": "on-demand",
    "source_url": "https://hyper.ai/en/pricing",
-   "fetched_at": "2026-12-22T08:47:03.777Z",
+   "fetched_at": "2026-12-23T08:47:05.643Z",
    "instance": "GeForce RTX 5090",
    "source_quote": "GeForce RTX 5090 Next-gen consumer flagship GPU $0.62/h 32 GB VRAM"
   },
@@ -4188,7 +4188,7 @@
    "usd_hr": 1.2,
    "kind": "on-demand",
    "source_url": "https://hyper.ai/en/pricing",
-   "fetched_at": "2026-12-22T08:47:03.777Z",
+   "fetched_at": "2026-12-23T08:47:05.643Z",
    "instance": "RTX PRO 6000",
    "source_quote": "RTX PRO 6000 Professional workstation GPU $1.20/h 96 GB VRAM"
   },
@@ -4199,7 +4199,7 @@
    "usd_hr": 2.4,
    "kind": "on-demand",
    "source_url": "https://hyper.ai/en/pricing",
-   "fetched_at": "2026-12-22T08:47:03.777Z",
+   "fetched_at": "2026-12-23T08:47:05.643Z",
    "instance": "H100",
    "source_quote": "H100 The most powerful AI training and inference GPU $2.40/h 80 GB VRAM"
   },
@@ -4210,7 +4210,7 @@
    "usd_hr": 2.39,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Secure Cloud capacity offered for AMD Instinct MI300X OAM"
   },
@@ -4221,9 +4221,10 @@
    "usd_hr": 5.49,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "RunPod API: no 1-GPU Secure Cloud capacity offered for AMD Instinct MI350 OAM"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "in-stock",
+   "stock_level": "low",
+   "source_quote": "RunPod API: Secure Cloud stock Low for 1 GPU of AMD Instinct MI350 OAM"
   },
   {
    "provider": "runpod",
@@ -4232,14 +4233,9 @@
    "usd_hr": 2.09,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "stock_places": [
-    "Canada",
-    "Europe"
-   ],
-   "source_quote": "A100 PCIe 80 GB VRAM 117 GB RAM 8 vCPUs $ 2.09 /hr 80 GB VRAM 117 GB RAM 8 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA A100 80GB PCIe; data centres in Canada, Europe",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "A100 PCIe 80 GB VRAM 117 GB RAM 8 vCPUs $ 2.09 /hr 80 GB VRAM 117 GB RAM 8 vCPUs  | RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA A100 80GB PCIe",
    "vcpus": 8,
    "ram_label": "117 GB RAM"
   },
@@ -4250,7 +4246,9 @@
    "usd_hr": 1.19,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA A100 80GB PCIe"
   },
   {
    "provider": "runpod",
@@ -4259,7 +4257,7 @@
    "usd_hr": 1,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA A100-SXM4-40GB"
   },
@@ -4270,7 +4268,7 @@
    "usd_hr": 2.19,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "high",
    "stock_places": [
@@ -4288,7 +4286,7 @@
    "usd_hr": 1.39,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
    "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA A100-SXM4-80GB"
@@ -4300,9 +4298,11 @@
    "usd_hr": 0.59,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "A40 48 GB VRAM 50 GB RAM 9 vCPUs $ 0.59 /hr 48 GB VRAM 50 GB RAM 9 vCPUs  | RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA A40",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "in-stock",
+   "stock_level": "low",
+   "region": "Europe",
+   "source_quote": "A40 48 GB VRAM 50 GB RAM 9 vCPUs $ 0.59 /hr 48 GB VRAM 50 GB RAM 9 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA A40; data centres in Europe",
    "vcpus": 9,
    "ram_label": "50 GB RAM"
   },
@@ -4313,15 +4313,15 @@
    "usd_hr": 8.99,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
-   "stock_level": "medium",
+   "stock_level": "high",
    "stock_places": [
     "Canada",
     "Europe",
     "United States"
    ],
-   "source_quote": "B200 180 GB VRAM 283 GB RAM 28 vCPUs $ 8.99 /hr 180 GB VRAM 283 GB RAM 28 vCPUs  | RunPod API: Secure Cloud stock Medium for 1 GPU of NVIDIA B200; data centres in Canada, Europe, United States",
+   "source_quote": "B200 180 GB VRAM 283 GB RAM 28 vCPUs $ 8.99 /hr 180 GB VRAM 283 GB RAM 28 vCPUs  | RunPod API: Secure Cloud stock High for 1 GPU of NVIDIA B200; data centres in Canada, Europe, United States",
    "vcpus": 28,
    "ram_label": "283 GB RAM"
   },
@@ -4332,7 +4332,7 @@
    "usd_hr": 5.98,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4341,7 +4341,7 @@
    "usd_hr": 9.29,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
    "region": "Europe",
@@ -4356,7 +4356,7 @@
    "usd_hr": 6.94,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4365,7 +4365,7 @@
    "usd_hr": 0.13,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA GeForce RTX 3070"
   },
@@ -4376,10 +4376,9 @@
    "usd_hr": 0.17,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA GeForce RTX 3080"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA GeForce RTX 3080"
   },
   {
    "provider": "runpod",
@@ -4388,10 +4387,9 @@
    "usd_hr": 0.18,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA GeForce RTX 3080 Ti"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA GeForce RTX 3080 Ti"
   },
   {
    "provider": "runpod",
@@ -4400,7 +4398,7 @@
    "usd_hr": 0.5,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RTX 3090 24 GB VRAM 125 GB RAM 16 vCPUs $ 0.5 /hr 24 GB VRAM 125 GB RAM 16 vCPUs  | RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA GeForce RTX 3090",
    "vcpus": 16,
@@ -4413,9 +4411,10 @@
    "usd_hr": 0.22,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA GeForce RTX 3090"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "in-stock",
+   "stock_level": "low",
+   "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA GeForce RTX 3090"
   },
   {
    "provider": "runpod",
@@ -4424,7 +4423,7 @@
    "usd_hr": 0.27,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA GeForce RTX 3090 Ti"
   },
@@ -4435,7 +4434,7 @@
    "usd_hr": 0.19,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA GeForce RTX 4070 Ti"
   },
@@ -4446,7 +4445,7 @@
    "usd_hr": 0.27,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA GeForce RTX 4080"
   },
@@ -4457,7 +4456,7 @@
    "usd_hr": 0.28,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA GeForce RTX 4080 SUPER"
   },
@@ -4468,11 +4467,14 @@
    "usd_hr": 0.89,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
-   "region": "Europe",
-   "source_quote": "RTX 4090 24 GB VRAM 41 GB RAM 6 vCPUs $ 0.89 /hr 24 GB VRAM 41 GB RAM 6 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA GeForce RTX 4090; data centres in Europe",
+   "stock_places": [
+    "Europe",
+    "United States"
+   ],
+   "source_quote": "RTX 4090 24 GB VRAM 41 GB RAM 6 vCPUs $ 0.89 /hr 24 GB VRAM 41 GB RAM 6 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA GeForce RTX 4090; data centres in Europe, United States",
    "vcpus": 6,
    "ram_label": "41 GB RAM"
   },
@@ -4483,7 +4485,7 @@
    "usd_hr": 0.34,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4492,7 +4494,7 @@
    "usd_hr": 0.39,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
    "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA GeForce RTX 5080"
@@ -4504,10 +4506,11 @@
    "usd_hr": 1.39,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
-   "source_quote": "RTX 5090 32 GB VRAM 35 GB RAM 9 vCPUs $ 1.39 /hr 32 GB VRAM 35 GB RAM 9 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA GeForce RTX 5090",
+   "region": "Europe",
+   "source_quote": "RTX 5090 32 GB VRAM 35 GB RAM 9 vCPUs $ 1.39 /hr 32 GB VRAM 35 GB RAM 9 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA GeForce RTX 5090; data centres in Europe",
    "vcpus": 9,
    "ram_label": "35 GB RAM"
   },
@@ -4518,10 +4521,7 @@
    "usd_hr": 0.69,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA GeForce RTX 5090"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4530,17 +4530,18 @@
    "usd_hr": 4.39,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "high",
    "stock_places": [
     "Canada",
     "Europe",
+    "France",
     "India",
     "Japan",
     "United States"
    ],
-   "source_quote": "H100 SXM 80 GB VRAM 125 GB RAM 20 vCPUs $ 4.39 /hr 80 GB VRAM 125 GB RAM 20 vCPUs  | RunPod API: Secure Cloud stock High for 1 GPU of NVIDIA H100 80GB HBM3; data centres in Canada, Europe, India, Japan, United States",
+   "source_quote": "H100 SXM 80 GB VRAM 125 GB RAM 20 vCPUs $ 4.39 /hr 80 GB VRAM 125 GB RAM 20 vCPUs  | RunPod API: Secure Cloud stock High for 1 GPU of NVIDIA H100 80GB HBM3; data centres in Canada, Europe, France, India, Japan, United States",
    "vcpus": 20,
    "ram_label": "125 GB RAM"
   },
@@ -4551,7 +4552,7 @@
    "usd_hr": 2.69,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4560,7 +4561,7 @@
    "usd_hr": 3.19,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
    "region": "United States",
@@ -4575,7 +4576,9 @@
    "usd_hr": 2.59,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA H100 NVL"
   },
   {
    "provider": "runpod",
@@ -4584,9 +4587,11 @@
    "usd_hr": 2.89,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "H100 PCIe 80 GB VRAM 188 GB RAM 16 vCPUs $ 2.89 /hr 80 GB VRAM 188 GB RAM 16 vCPUs  | RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA H100 PCIe",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "in-stock",
+   "stock_level": "low",
+   "region": "United States",
+   "source_quote": "H100 PCIe 80 GB VRAM 188 GB RAM 16 vCPUs $ 2.89 /hr 80 GB VRAM 188 GB RAM 16 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA H100 PCIe; data centres in United States",
    "vcpus": 16,
    "ram_label": "188 GB RAM"
   },
@@ -4597,9 +4602,7 @@
    "usd_hr": 1.99,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA H100 PCIe"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4608,15 +4611,16 @@
    "usd_hr": 5.29,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "high",
    "stock_places": [
     "Canada",
     "Europe",
+    "France",
     "United States"
    ],
-   "source_quote": "H200 141 GB VRAM 276 GB RAM 24 vCPUs $ 5.29 /hr 141 GB VRAM 276 GB RAM 24 vCPUs  | RunPod API: Secure Cloud stock High for 1 GPU of NVIDIA H200; data centres in Canada, Europe, United States",
+   "source_quote": "H200 141 GB VRAM 276 GB RAM 24 vCPUs $ 5.29 /hr 141 GB VRAM 276 GB RAM 24 vCPUs  | RunPod API: Secure Cloud stock High for 1 GPU of NVIDIA H200; data centres in Canada, Europe, France, United States",
    "vcpus": 24,
    "ram_label": "276 GB RAM"
   },
@@ -4627,7 +4631,7 @@
    "usd_hr": 3.59,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4636,7 +4640,7 @@
    "usd_hr": 3.79,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA H200 NVL"
   },
@@ -4647,14 +4651,11 @@
    "usd_hr": 0.69,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
-   "stock_places": [
-    "Europe",
-    "United States"
-   ],
-   "source_quote": "L4 24 GB VRAM 50 GB RAM 12 vCPUs $ 0.69 /hr 24 GB VRAM 50 GB RAM 12 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA L4; data centres in Europe, United States",
+   "region": "Europe",
+   "source_quote": "L4 24 GB VRAM 50 GB RAM 12 vCPUs $ 0.69 /hr 24 GB VRAM 50 GB RAM 12 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA L4; data centres in Europe",
    "vcpus": 12,
    "ram_label": "50 GB RAM"
   },
@@ -4665,7 +4666,7 @@
    "usd_hr": 0.82,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "L40 48 GB VRAM 94 GB RAM 8 vCPUs $ 0.82 /hr 48 GB VRAM 94 GB RAM 8 vCPUs  | RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA L40",
    "vcpus": 8,
@@ -4678,10 +4679,9 @@
    "usd_hr": 0.69,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA L40"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA L40"
   },
   {
    "provider": "runpod",
@@ -4690,9 +4690,11 @@
    "usd_hr": 1.09,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "L40S 48 GB VRAM 94 GB RAM 16 vCPUs $ 1.09 /hr 48 GB VRAM 94 GB RAM 16 vCPUs  | RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA L40S",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "in-stock",
+   "stock_level": "low",
+   "region": "Europe",
+   "source_quote": "L40S 48 GB VRAM 94 GB RAM 16 vCPUs $ 1.09 /hr 48 GB VRAM 94 GB RAM 16 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA L40S; data centres in Europe",
    "vcpus": 16,
    "ram_label": "94 GB RAM"
   },
@@ -4703,9 +4705,7 @@
    "usd_hr": 0.79,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA L40S"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4714,11 +4714,9 @@
    "usd_hr": 0.24,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "region": "Europe",
-   "source_quote": "RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX 2000 Ada Generation; data centres in Europe"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA RTX 2000 Ada Generation"
   },
   {
    "provider": "runpod",
@@ -4727,11 +4725,9 @@
    "usd_hr": 0.28,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "region": "Europe",
-   "source_quote": "RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX 4000 Ada Generation; data centres in Europe"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA RTX 4000 Ada Generation"
   },
   {
    "provider": "runpod",
@@ -4740,7 +4736,9 @@
    "usd_hr": 0.2,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA RTX 4000 Ada Generation"
   },
   {
    "provider": "runpod",
@@ -4749,7 +4747,7 @@
    "usd_hr": 0.49,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA RTX 5000 Ada Generation"
   },
@@ -4760,7 +4758,7 @@
    "usd_hr": 1.09,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
    "region": "United States",
@@ -4775,7 +4773,7 @@
    "usd_hr": 0.74,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4784,10 +4782,11 @@
    "usd_hr": 0.25,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
-   "source_quote": "RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX A4000"
+   "region": "Europe",
+   "source_quote": "RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX A4000; data centres in Europe"
   },
   {
    "provider": "runpod",
@@ -4796,10 +4795,9 @@
    "usd_hr": 0.17,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA RTX A4000"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA RTX A4000"
   },
   {
    "provider": "runpod",
@@ -4808,7 +4806,7 @@
    "usd_hr": 0.25,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA RTX A4500"
   },
@@ -4819,7 +4817,7 @@
    "usd_hr": 0.19,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA RTX A4500"
   },
@@ -4830,9 +4828,11 @@
    "usd_hr": 0.27,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "RTX A5000 24 GB VRAM 25 GB RAM 9 vCPUs $ 0.27 /hr 24 GB VRAM 25 GB RAM 9 vCPUs  | RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA RTX A5000",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "in-stock",
+   "stock_level": "low",
+   "region": "Europe",
+   "source_quote": "RTX A5000 24 GB VRAM 25 GB RAM 9 vCPUs $ 0.27 /hr 24 GB VRAM 25 GB RAM 9 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX A5000; data centres in Europe",
    "vcpus": 9,
    "ram_label": "25 GB RAM"
   },
@@ -4843,9 +4843,7 @@
    "usd_hr": 0.16,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA RTX A5000"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4854,11 +4852,14 @@
    "usd_hr": 0.69,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
    "stock_level": "low",
-   "region": "Canada",
-   "source_quote": "RTX A6000 48 GB VRAM 50 GB RAM 9 vCPUs $ 0.69 /hr 48 GB VRAM 50 GB RAM 9 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX A6000; data centres in Canada",
+   "stock_places": [
+    "Canada",
+    "Europe"
+   ],
+   "source_quote": "RTX A6000 48 GB VRAM 50 GB RAM 9 vCPUs $ 0.69 /hr 48 GB VRAM 50 GB RAM 9 vCPUs  | RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX A6000; data centres in Canada, Europe",
    "vcpus": 9,
    "ram_label": "50 GB RAM"
   },
@@ -4869,7 +4870,7 @@
    "usd_hr": 0.33,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4878,11 +4879,11 @@
    "usd_hr": 0.57,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
-   "stock_level": "medium",
+   "stock_level": "low",
    "region": "Europe",
-   "source_quote": "RunPod API: Secure Cloud stock Medium for 1 GPU of NVIDIA RTX PRO 4000 Blackwell; data centres in Europe"
+   "source_quote": "RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX PRO 4000 Blackwell; data centres in Europe"
   },
   {
    "provider": "runpod",
@@ -4891,9 +4892,11 @@
    "usd_hr": 0.72,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA RTX PRO 4500 Blackwell"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "in-stock",
+   "stock_level": "low",
+   "region": "Europe",
+   "source_quote": "RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX PRO 4500 Blackwell; data centres in Europe"
   },
   {
    "provider": "runpod",
@@ -4902,7 +4905,7 @@
    "usd_hr": 0.96,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA RTX PRO 5000 Blackwell"
   },
@@ -4913,7 +4916,7 @@
    "usd_hr": 0.82,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA RTX PRO 5000 Blackwell"
   },
@@ -4924,9 +4927,10 @@
    "usd_hr": 1.64,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "out-of-stock",
-   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "in-stock",
+   "stock_level": "low",
+   "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
   },
   {
    "provider": "runpod",
@@ -4935,15 +4939,14 @@
    "usd_hr": 2.69,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "in-stock",
-   "stock_level": "medium",
+   "stock_level": "low",
    "stock_places": [
-    "Canada",
     "Europe",
     "United States"
    ],
-   "source_quote": "RunPod API: Secure Cloud stock Medium for 1 GPU of NVIDIA RTX PRO 6000 Blackwell Server Edition; data centres in Canada, Europe, United States"
+   "source_quote": "RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX PRO 6000 Blackwell Server Edition; data centres in Europe, United States"
   },
   {
    "provider": "runpod",
@@ -4952,7 +4955,7 @@
    "usd_hr": 1.69,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z"
+   "fetched_at": "2026-12-23T08:47:03.668Z"
   },
   {
    "provider": "runpod",
@@ -4961,11 +4964,9 @@
    "usd_hr": 2.79,
    "kind": "secure",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "region": "Europe",
-   "source_quote": "RunPod API: Secure Cloud stock Low for 1 GPU of NVIDIA RTX PRO 6000 Blackwell Workstation Edition; data centres in Europe"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Secure Cloud capacity offered for NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
   },
   {
    "provider": "runpod",
@@ -4974,10 +4975,9 @@
    "usd_hr": 1.69,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
-   "availability": "in-stock",
-   "stock_level": "low",
-   "source_quote": "RunPod API: Community Cloud stock Low for 1 GPU of NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+   "fetched_at": "2026-12-23T08:47:03.668Z",
+   "availability": "out-of-stock",
+   "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
   },
   {
    "provider": "runpod",
@@ -4986,7 +4986,7 @@
    "usd_hr": 0.23,
    "kind": "community",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "out-of-stock",
    "source_quote": "RunPod API: no 1-GPU Community Cloud capacity offered for Tesla V100-SXM2-16GB"
   },
@@ -4998,7 +4998,7 @@
    "kind": "serverless",
    "instance": "Flex worker",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "not-reported",
    "source_quote": "B300 | 288 GB | Flex worker | $13.99/hr"
   },
@@ -5010,7 +5010,7 @@
    "kind": "serverless",
    "instance": "Flex worker",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "not-reported",
    "source_quote": "B200 | 180 GB | Flex worker | $12.19/hr"
   },
@@ -5022,7 +5022,7 @@
    "kind": "serverless",
    "instance": "Flex worker",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "not-reported",
    "source_quote": "H200 | 141 GB | Flex worker | $6.99/hr"
   },
@@ -5034,7 +5034,7 @@
    "kind": "serverless",
    "instance": "Flex worker",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "not-reported",
    "source_quote": "RTX 6000 Pro | 96 GB | Flex worker | $3.69/hr"
   },
@@ -5046,7 +5046,7 @@
    "kind": "serverless",
    "instance": "Flex worker",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "not-reported",
    "source_quote": "H100 | 80 GB | Flex worker | $5.89/hr"
   },
@@ -5058,7 +5058,7 @@
    "kind": "serverless",
    "instance": "Flex worker",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "not-reported",
    "source_quote": "A100 | 80 GB | Flex worker | $2.99/hr"
   },
@@ -5070,7 +5070,7 @@
    "kind": "serverless",
    "instance": "Flex worker",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "not-reported",
    "source_quote": "5090 | 32 GB | Flex worker | $1.89/hr"
   },
@@ -5082,7 +5082,7 @@
    "kind": "serverless",
    "instance": "Flex worker",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "not-reported",
    "source_quote": "RTX PRO 4500 Blackwell | 32 GB | Flex worker | $1.15/hr"
   },
@@ -5094,7 +5094,7 @@
    "kind": "serverless",
    "instance": "Flex worker",
    "source_url": "https://www.runpod.io/pricing",
-   "fetched_at": "2026-12-22T08:47:03.514Z",
+   "fetched_at": "2026-12-23T08:47:03.668Z",
    "availability": "not-reported",
    "source_quote": "4090 | 24 GB | Flex worker | $1.34/hr"
   },
@@ -5113,7 +5113,7 @@
    "ram_label": "2900 GiB",
    "disk_label": "22 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA B300 SXM6 288 GB 208 2900 GiB 22 TiB SSD $9.50"
   },
   {
@@ -5131,7 +5131,7 @@
    "ram_label": "2900 GiB",
    "disk_label": "22 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA HGX B200 180 GB 208 2900 GiB 22 TiB SSD $7.69"
   },
   {
@@ -5149,7 +5149,7 @@
    "ram_label": "1800 GiB",
    "disk_label": "22 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA HGX H100 80 GB 208 1800 GiB 22 TiB SSD $4.59"
   },
   {
@@ -5167,7 +5167,7 @@
    "ram_label": "1800 GiB",
    "disk_label": "19.5 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA HGX A100 80 GB 240 1800 GiB 19.5 TiB SSD $3.19"
   },
   {
@@ -5185,7 +5185,7 @@
    "ram_label": "1800 GiB",
    "disk_label": "5.8 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA HGX A100 40 GB 124 1800 GiB 5.8 TiB SSD $1.99"
   },
   {
@@ -5203,7 +5203,7 @@
    "ram_label": "448 GiB",
    "disk_label": "5.8 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA Tesla V100 16 GB 88 448 GiB 5.8 TiB SSD $0.79"
   },
   {
@@ -5221,7 +5221,7 @@
    "ram_label": "1440 GiB",
    "disk_label": "11 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA B200 SXM6 180 GB 104 1440 GiB 11 TiB SSD $7.79"
   },
   {
@@ -5239,7 +5239,7 @@
    "ram_label": "900 GiB",
    "disk_label": "11 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA H100 SXM 80 GB 104 900 GiB 11 TiB SSD $4.69"
   },
   {
@@ -5257,7 +5257,7 @@
    "ram_label": "900 GiB",
    "disk_label": "1 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA A100 PCIe 40 GB 120 900 GiB 1 TiB SSD $1.99"
   },
   {
@@ -5275,7 +5275,7 @@
    "ram_label": "400 GiB",
    "disk_label": "1 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA A6000 48 GB 56 400 GiB 1 TiB SSD $1.09"
   },
   {
@@ -5293,7 +5293,7 @@
    "ram_label": "720 GiB",
    "disk_label": "5.5 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA B200 SXM6 180 GB 52 720 GiB 5.5 TiB SSD $7.89"
   },
   {
@@ -5311,7 +5311,7 @@
    "ram_label": "450 GiB",
    "disk_label": "5.5 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA H100 SXM 80 GB 52 450 GiB 5.5 TiB SSD $4.79"
   },
   {
@@ -5329,7 +5329,7 @@
    "ram_label": "450 GiB",
    "disk_label": "1 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA A100 PCIe 40 GB 60 450 GiB 1 TiB SSD $1.99"
   },
   {
@@ -5347,7 +5347,7 @@
    "ram_label": "200 GiB",
    "disk_label": "1 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA A6000 48 GB 28 200 GiB 1 TiB SSD $1.09"
   },
   {
@@ -5365,7 +5365,7 @@
    "ram_label": "360 GiB",
    "disk_label": "2.75 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA B200 SXM6 180 GB 26 360 GiB 2.75 TiB SSD $7.99"
   },
   {
@@ -5383,7 +5383,7 @@
    "ram_label": "432 GiB",
    "disk_label": "4 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA GH200 96 GB 64 432 GiB 4 TiB SSD $2.59"
   },
   {
@@ -5401,7 +5401,7 @@
    "ram_label": "225 GiB",
    "disk_label": "2.75 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA H100 SXM 80 GB 26 225 GiB 2.75 TiB SSD $4.89"
   },
   {
@@ -5419,7 +5419,7 @@
    "ram_label": "225 GiB",
    "disk_label": "1 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA H100 PCIe 80 GB 26 225 GiB 1 TiB SSD $3.79"
   },
   {
@@ -5437,7 +5437,7 @@
    "ram_label": "220 GiB",
    "disk_label": "512 GiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA A100 SXM 40 GB 30 220 GiB 512 GiB SSD $1.99"
   },
   {
@@ -5455,7 +5455,7 @@
    "ram_label": "225 GiB",
    "disk_label": "512 GiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA A100 PCIe 40 GB 30 225 GiB 512 GiB SSD $1.99"
   },
   {
@@ -5473,7 +5473,7 @@
    "ram_label": "226 GiB",
    "disk_label": "1.3 TiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA A10 24 GB 30 226 GiB 1.3 TiB SSD $1.29"
   },
   {
@@ -5491,7 +5491,7 @@
    "ram_label": "100 GiB",
    "disk_label": "512 GiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA A6000 48 GB 14 100 GiB 512 GiB SSD $1.09"
   },
   {
@@ -5509,7 +5509,7 @@
    "ram_label": "46 GiB",
    "disk_label": "512 GiB SSD",
    "source_url": "https://lambda.ai/instances",
-   "fetched_at": "2026-12-22T08:47:02.929Z",
+   "fetched_at": "2026-12-23T08:47:03.033Z",
    "source_quote": "NVIDIA Quadro RTX 6000 24 GB 14 46 GiB 512 GiB SSD $0.69"
   },
   {
@@ -5519,7 +5519,7 @@
    "usd_hr": 9.5,
    "kind": "on-demand",
    "source_url": "https://docs.nebius.com/compute/resources/pricing",
-   "fetched_at": "2026-12-22T08:47:02.806Z"
+   "fetched_at": "2026-12-23T08:47:02.718Z"
   },
   {
    "provider": "nebius",
@@ -5528,7 +5528,7 @@
    "usd_hr": 8.5,
    "kind": "on-demand",
    "source_url": "https://docs.nebius.com/compute/resources/pricing",
-   "fetched_at": "2026-12-22T08:47:02.806Z"
+   "fetched_at": "2026-12-23T08:47:02.718Z"
   },
   {
    "provider": "nebius",
@@ -5537,7 +5537,7 @@
    "usd_hr": 5.4,
    "kind": "on-demand",
    "source_url": "https://docs.nebius.com/compute/resources/pricing",
-   "fetched_at": "2026-12-22T08:47:02.806Z"
+   "fetched_at": "2026-12-23T08:47:02.718Z"
   },
   {
    "provider": "nebius",
@@ -5546,7 +5546,7 @@
    "usd_hr": 4.5,
    "kind": "on-demand",
    "source_url": "https://docs.nebius.com/compute/resources/pricing",
-   "fetched_at": "2026-12-22T08:47:02.806Z"
+   "fetched_at": "2026-12-23T08:47:02.718Z"
   },
   {
    "provider": "nebius",
@@ -5555,7 +5555,7 @@
    "usd_hr": 1.8,
    "kind": "on-demand",
    "source_url": "https://docs.nebius.com/compute/resources/pricing",
-   "fetched_at": "2026-12-22T08:47:02.806Z"
+   "fetched_at": "2026-12-23T08:47:02.718Z"
   },
   {
    "provider": "nebius",
@@ -5564,246 +5564,246 @@
    "usd_hr": 1.35,
    "kind": "on-demand",
    "source_url": "https://docs.nebius.com/compute/resources/pricing",
-   "fetched_at": "2026-12-22T08:47:02.806Z"
+   "fetched_at": "2026-12-23T08:47:02.718Z"
   },
   {
    "provider": "datacrunch",
    "gpu": "gb300",
    "vram_gb": 288,
-   "usd_hr": 15.93,
+   "usd_hr": 17.42,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "gb300",
    "vram_gb": 288,
-   "usd_hr": 7.964,
+   "usd_hr": 6.969,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "b300",
    "vram_gb": 268,
-   "usd_hr": 13.85,
+   "usd_hr": 15.15,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "b300",
    "vram_gb": 268,
-   "usd_hr": 6.925,
+   "usd_hr": 6.06,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "b200",
    "vram_gb": 180,
-   "usd_hr": 10.44,
+   "usd_hr": 10.1,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "b200",
    "vram_gb": 180,
-   "usd_hr": 5.22,
+   "usd_hr": 4.04,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "h200",
    "vram_gb": 141,
-   "usd_hr": 7.402,
+   "usd_hr": 7.976,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "h200",
    "vram_gb": 141,
-   "usd_hr": 3.701,
+   "usd_hr": 3.19,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "h100-sxm",
    "vram_gb": 80,
-   "usd_hr": 5.619,
+   "usd_hr": 5.675,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "h100-sxm",
    "vram_gb": 80,
-   "usd_hr": 2.81,
+   "usd_hr": 2.27,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "a100-sxm-80",
    "vram_gb": 80,
-   "usd_hr": 2.584,
+   "usd_hr": 2.153,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "a100-sxm-80",
    "vram_gb": 80,
-   "usd_hr": 1.292,
+   "usd_hr": 0.862,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "a100-sxm-40",
    "vram_gb": 40,
-   "usd_hr": 1.732,
+   "usd_hr": 1.588,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "a100-sxm-40",
    "vram_gb": 40,
-   "usd_hr": 0.866,
+   "usd_hr": 0.635,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "v100",
    "vram_gb": 16,
-   "usd_hr": 0.271,
+   "usd_hr": 0.277,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "v100",
    "vram_gb": 16,
-   "usd_hr": 0.1355,
+   "usd_hr": 0.111,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "rtx-pro-6000",
    "vram_gb": 96,
-   "usd_hr": 3.149,
+   "usd_hr": 3.243,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "rtx-pro-6000",
    "vram_gb": 96,
-   "usd_hr": 1.575,
+   "usd_hr": 1.297,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "l40s",
    "vram_gb": 48,
-   "usd_hr": 1.958,
+   "usd_hr": 1.552,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "l40s",
    "vram_gb": 48,
-   "usd_hr": 0.979,
+   "usd_hr": 0.621,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "rtx-6000-ada",
    "vram_gb": 48,
-   "usd_hr": 1.722,
+   "usd_hr": 1.756,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "rtx-6000-ada",
    "vram_gb": 48,
-   "usd_hr": 0.861,
+   "usd_hr": 0.695,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "rtx-a6000",
    "vram_gb": 48,
-   "usd_hr": 0.951,
+   "usd_hr": 0.961,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
    "provider": "datacrunch",
    "gpu": "rtx-a6000",
    "vram_gb": 48,
-   "usd_hr": 0.4755,
+   "usd_hr": 0.385,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
@@ -5813,7 +5813,7 @@
    "usd_hr": 1,
    "kind": "on-demand",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
@@ -5823,7 +5823,7 @@
    "usd_hr": 0.5,
    "kind": "spot",
    "source_url": "https://datacrunch.io/pricing",
-   "fetched_at": "2026-12-22T08:47:02.952Z",
+   "fetched_at": "2026-12-23T08:47:03.193Z",
    "min_gpus": 1
   },
   {
@@ -5833,7 +5833,7 @@
    "usd_hr": 1.99,
    "kind": "on-demand",
    "source_url": "https://support.voltagepark.com/article/example-deploying-gpt-oss-on-voltage-park",
-   "fetched_at": "2026-12-22T08:47:03.102Z"
+   "fetched_at": "2026-12-23T08:47:03.089Z"
   },
   {
    "provider": "jarvislabs",
@@ -5842,7 +5842,7 @@
    "usd_hr": 7.99,
    "kind": "on-demand",
    "source_url": "https://jarvislabs.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.234Z"
+   "fetched_at": "2026-12-23T08:47:02.732Z"
   },
   {
    "provider": "jarvislabs",
@@ -5851,7 +5851,7 @@
    "usd_hr": 4.59,
    "kind": "on-demand",
    "source_url": "https://jarvislabs.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.234Z"
+   "fetched_at": "2026-12-23T08:47:02.732Z"
   },
   {
    "provider": "jarvislabs",
@@ -5860,7 +5860,7 @@
    "usd_hr": 3.49,
    "kind": "on-demand",
    "source_url": "https://jarvislabs.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.234Z"
+   "fetched_at": "2026-12-23T08:47:02.732Z"
   },
   {
    "provider": "jarvislabs",
@@ -5869,7 +5869,7 @@
    "usd_hr": 2.19,
    "kind": "on-demand",
    "source_url": "https://jarvislabs.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.234Z"
+   "fetched_at": "2026-12-23T08:47:02.732Z"
   },
   {
    "provider": "jarvislabs",
@@ -5878,7 +5878,7 @@
    "usd_hr": 1.49,
    "kind": "on-demand",
    "source_url": "https://jarvislabs.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.234Z"
+   "fetched_at": "2026-12-23T08:47:02.732Z"
   },
   {
    "provider": "jarvislabs",
@@ -5887,7 +5887,7 @@
    "usd_hr": 0.89,
    "kind": "on-demand",
    "source_url": "https://jarvislabs.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.234Z"
+   "fetched_at": "2026-12-23T08:47:02.732Z"
   },
   {
    "provider": "jarvislabs",
@@ -5896,7 +5896,7 @@
    "usd_hr": 0.41,
    "kind": "on-demand",
    "source_url": "https://jarvislabs.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.234Z"
+   "fetched_at": "2026-12-23T08:47:02.732Z"
   },
   {
    "provider": "jarvislabs",
@@ -5905,7 +5905,7 @@
    "usd_hr": 0.44,
    "kind": "on-demand",
    "source_url": "https://jarvislabs.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.234Z"
+   "fetched_at": "2026-12-23T08:47:02.732Z"
   },
   {
    "provider": "ovh",
@@ -5914,7 +5914,7 @@
    "usd_hr": 0.77,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 1
   },
   {
@@ -5924,7 +5924,7 @@
    "usd_hr": 3.07,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 1
   },
   {
@@ -5934,7 +5934,7 @@
    "usd_hr": 1,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 1
   },
   {
@@ -5944,7 +5944,7 @@
    "usd_hr": 2.99,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 1
   },
   {
@@ -5954,7 +5954,7 @@
    "usd_hr": 6.195,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 8
   },
   {
@@ -5964,7 +5964,7 @@
    "usd_hr": 24.36125,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 8
   },
   {
@@ -5974,7 +5974,7 @@
    "usd_hr": 1,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 1
   },
   {
@@ -5984,7 +5984,7 @@
    "usd_hr": 1.8,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 1
   },
   {
@@ -5994,7 +5994,7 @@
    "usd_hr": 0.6,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 1
   },
   {
@@ -6004,35 +6004,35 @@
    "usd_hr": 12.4125,
    "kind": "on-demand",
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
-   "fetched_at": "2026-12-22T08:47:03.345Z",
+   "fetched_at": "2026-12-23T08:47:02.881Z",
    "min_gpus": 8
   },
   {
    "provider": "spheron",
    "gpu": "b300",
    "vram_gb": 288,
-   "usd_hr": 16.64,
+   "usd_hr": 11.9,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "b300",
    "vram_gb": 288,
-   "usd_hr": 6.88,
+   "usd_hr": 7.58,
    "kind": "spot",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "h100",
    "vram_gb": 80,
-   "usd_hr": 2.86,
+   "usd_hr": 3.77,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
@@ -6041,7 +6041,7 @@
    "usd_hr": 1.3,
    "kind": "spot",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
@@ -6050,34 +6050,34 @@
    "usd_hr": 8.39,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "b200",
    "vram_gb": 192,
-   "usd_hr": 6.24,
+   "usd_hr": 4.79,
    "kind": "spot",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "h200",
    "vram_gb": 141,
-   "usd_hr": 4.8,
+   "usd_hr": 5.22,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "h200",
    "vram_gb": 141,
-   "usd_hr": 2.75,
+   "usd_hr": 1.36,
    "kind": "spot",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
@@ -6086,7 +6086,7 @@
    "usd_hr": 3.59,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
@@ -6095,25 +6095,25 @@
    "usd_hr": 3.02,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "a100",
    "vram_gb": 80,
-   "usd_hr": 1.49,
+   "usd_hr": 1.51,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "a100",
    "vram_gb": 80,
-   "usd_hr": 0.63,
+   "usd_hr": 1.09,
    "kind": "spot",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
@@ -6122,16 +6122,16 @@
    "usd_hr": 2.35,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "rtx-pro-6000",
    "vram_gb": 96,
-   "usd_hr": 1.23,
+   "usd_hr": 1.14,
    "kind": "spot",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
@@ -6140,16 +6140,7 @@
    "usd_hr": 1.38,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
-  },
-  {
-   "provider": "spheron",
-   "gpu": "rtx-5090",
-   "vram_gb": 32,
-   "usd_hr": 0.38,
-   "kind": "spot",
-   "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
@@ -6158,16 +6149,16 @@
    "usd_hr": 0.8,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "rtx-6000-ada",
    "vram_gb": 48,
-   "usd_hr": 0.72,
+   "usd_hr": 0.94,
    "kind": "spot",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
@@ -6176,34 +6167,25 @@
    "usd_hr": 1.06,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "l40s",
    "vram_gb": 48,
-   "usd_hr": 0.72,
+   "usd_hr": 0.78,
    "kind": "spot",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "spheron",
    "gpu": "rtx-4090",
    "vram_gb": 24,
-   "usd_hr": 1.18,
+   "usd_hr": 0.72,
    "kind": "on-demand",
    "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
-  },
-  {
-   "provider": "spheron",
-   "gpu": "rtx-4090",
-   "vram_gb": 24,
-   "usd_hr": 0.25,
-   "kind": "spot",
-   "source_url": "https://www.spheron.network/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.266Z"
+   "fetched_at": "2026-12-23T08:47:02.855Z"
   },
   {
    "provider": "azure",
@@ -6212,7 +6194,7 @@
    "usd_hr": 12.29,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96isr_H100_v5",
@@ -6227,7 +6209,7 @@
    "usd_hr": 0.738058625,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96asr_v4",
@@ -6242,7 +6224,7 @@
    "usd_hr": 0.67877,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 1,
    "gpu_count_reported": true,
    "instance": "Standard_NC24ads_A100_v4",
@@ -6257,7 +6239,7 @@
    "usd_hr": 11.061,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96is_H100_v5",
@@ -6272,7 +6254,7 @@
    "usd_hr": 1.56003,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 1,
    "gpu_count_reported": true,
    "instance": "Standard_NC40ads_H100_v5",
@@ -6287,7 +6269,7 @@
    "usd_hr": 3.399625,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96asr_A100_v4",
@@ -6302,7 +6284,7 @@
    "usd_hr": 4.09625,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96ams_A100_v4",
@@ -6317,7 +6299,7 @@
    "usd_hr": 0.6787705,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 4,
    "gpu_count_reported": true,
    "instance": "Standard_NC96ads_A100_v4",
@@ -6332,7 +6314,7 @@
    "usd_hr": 3.673,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 2,
    "gpu_count_reported": true,
    "instance": "Standard_NC48ads_A100_v4",
@@ -6347,7 +6329,7 @@
    "usd_hr": 6.98,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 1,
    "gpu_count_reported": true,
    "instance": "Standard_NC40ads_H100_v5",
@@ -6362,7 +6344,7 @@
    "usd_hr": 1.055194,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96amsr_A100_v4",
@@ -6377,7 +6359,7 @@
    "usd_hr": 1.56003,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 2,
    "gpu_count_reported": true,
    "instance": "Standard_NC80adis_H100_v5",
@@ -6392,7 +6374,7 @@
    "usd_hr": 3.399625,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96asr_v4",
@@ -6407,7 +6389,7 @@
    "usd_hr": 3.673,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 1,
    "gpu_count_reported": true,
    "instance": "Standard_NC24ads_A100_v4",
@@ -6422,7 +6404,7 @@
    "usd_hr": 2.271192,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96isr_H100_v5",
@@ -6437,7 +6419,7 @@
    "usd_hr": 4.09625,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96amsr_A100_v4",
@@ -6452,7 +6434,7 @@
    "usd_hr": 3.673,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 4,
    "gpu_count_reported": true,
    "instance": "Standard_NC96ads_A100_v4",
@@ -6467,7 +6449,7 @@
    "usd_hr": 2.04407275,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96is_H100_v5",
@@ -6482,7 +6464,7 @@
    "usd_hr": 0.6787705,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 2,
    "gpu_count_reported": true,
    "instance": "Standard_NC48ads_A100_v4",
@@ -6497,7 +6479,7 @@
    "usd_hr": 1.055194,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96ams_A100_v4",
@@ -6512,7 +6494,7 @@
    "usd_hr": 6.98,
    "kind": "on-demand",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 2,
    "gpu_count_reported": true,
    "instance": "Standard_NC80adis_H100_v5",
@@ -6527,7 +6509,7 @@
    "usd_hr": 0.7479175,
    "kind": "spot",
    "source_url": "https://prices.azure.com/api/retail/prices",
-   "fetched_at": "2026-12-22T08:47:04.701Z",
+   "fetched_at": "2026-12-23T08:47:03.416Z",
    "min_gpus": 8,
    "gpu_count_reported": true,
    "instance": "Standard_ND96asr_A100_v4",
@@ -6551,27 +6533,27 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"rateCode\":\"3D4V8UAYEMB38GU2.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"55.0400000000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"192\",\"Instance Type\":\"p5.48xlarge\",\"Memory\":\"2048 GiB\",\"Storage\":\"8 x 3840 GB SSD\",\"Network Performance\":\"3200 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
   },
   {
    "provider": "aws",
-   "gpu": "l40s",
-   "vram_gb": 48,
-   "usd_hr": 3.7663975,
+   "gpu": "a100-sxm-80",
+   "vram_gb": 80,
+   "usd_hr": 3.43088125,
    "kind": "on-demand",
    "min_gpus": 8,
    "gpu_count_reported": true,
-   "instance": "g6e.48xlarge",
-   "vcpus": 192,
-   "ram_gib": 1536,
-   "ram_label": "1536 GiB",
-   "disk_label": "4 x 1900 GB NVMe SSD",
+   "instance": "p4de.24xlarge",
+   "vcpus": 96,
+   "ram_gib": 1152,
+   "ram_label": "1152 GiB",
+   "disk_label": "8 x 1000 SSD",
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
-   "source_quote": "{\"rateCode\":\"M9EE3CA99HPWQJDG.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"30.1311800000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"192\",\"Instance Type\":\"g6e.48xlarge\",\"Memory\":\"1536 GiB\",\"Storage\":\"4 x 1900 GB NVMe SSD\",\"Network Performance\":\"400 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
+   "fetched_at": "2026-12-23T08:47:02.583Z",
+   "source_quote": "{\"rateCode\":\"9YGSXBKY3DFY79G8.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"27.4470500000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"96\",\"Instance Type\":\"p4de.24xlarge\",\"Memory\":\"1152 GiB\",\"Storage\":\"8 x 1000 SSD\",\"Network Performance\":\"400 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
   },
   {
    "provider": "aws",
@@ -6589,7 +6571,7 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"rateCode\":\"H7NGEAC6UEHNTKSJ.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"21.9576420000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"96\",\"Instance Type\":\"p4d.24xlarge\",\"Memory\":\"1152 GiB\",\"Storage\":\"8 x 1000 SSD\",\"Network Performance\":\"400 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
   },
   {
@@ -6608,46 +6590,27 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"rateCode\":\"HEU7PA78QPB8SDYY.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"1.8610000000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"4\",\"Instance Type\":\"g6e.xlarge\",\"Memory\":\"32 GiB\",\"Storage\":\"1 x 250 GB NVMe SSD\",\"Network Performance\":\"Up to 20 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
   },
   {
    "provider": "aws",
-   "gpu": "a100-sxm-80",
-   "vram_gb": 80,
-   "usd_hr": 3.43088125,
+   "gpu": "l40s",
+   "vram_gb": 48,
+   "usd_hr": 3.7663975,
    "kind": "on-demand",
    "min_gpus": 8,
    "gpu_count_reported": true,
-   "instance": "p4de.24xlarge",
-   "vcpus": 96,
-   "ram_gib": 1152,
-   "ram_label": "1152 GiB",
-   "disk_label": "8 x 1000 SSD",
-   "region": "us-east-1",
-   "availability": "not-reported",
-   "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
-   "source_quote": "{\"rateCode\":\"9YGSXBKY3DFY79G8.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"27.4470500000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"96\",\"Instance Type\":\"p4de.24xlarge\",\"Memory\":\"1152 GiB\",\"Storage\":\"8 x 1000 SSD\",\"Network Performance\":\"400 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
-  },
-  {
-   "provider": "aws",
-   "gpu": "h200",
-   "vram_gb": 141,
-   "usd_hr": 7.912,
-   "kind": "on-demand",
-   "min_gpus": 8,
-   "gpu_count_reported": true,
-   "instance": "p5e.48xlarge",
+   "instance": "g6e.48xlarge",
    "vcpus": 192,
-   "ram_gib": 2048,
-   "ram_label": "2048 GiB",
-   "disk_label": "8 x 3840 GB SSD",
+   "ram_gib": 1536,
+   "ram_label": "1536 GiB",
+   "disk_label": "4 x 1900 GB NVMe SSD",
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
-   "source_quote": "{\"rateCode\":\"S5ZY3CRXTR2X63QF.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"63.2960000000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"192\",\"Instance Type\":\"p5e.48xlarge\",\"Memory\":\"2048 GiB\",\"Storage\":\"8 x 3840 GB SSD\",\"Network Performance\":\"3200 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
+   "fetched_at": "2026-12-23T08:47:02.583Z",
+   "source_quote": "{\"rateCode\":\"M9EE3CA99HPWQJDG.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"30.1311800000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"192\",\"Instance Type\":\"g6e.48xlarge\",\"Memory\":\"1536 GiB\",\"Storage\":\"4 x 1900 GB NVMe SSD\",\"Network Performance\":\"400 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
   },
   {
    "provider": "aws",
@@ -6665,7 +6628,7 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"rateCode\":\"QFBFRS7GP2ZMEFXD.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"13.3504000000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"192\",\"Instance Type\":\"g6.48xlarge\",\"Memory\":\"768 GiB\",\"Storage\":\"8 x 940 NVMe SSD\",\"Network Performance\":\"100 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
   },
   {
@@ -6684,7 +6647,7 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"rateCode\":\"TPKUC6XYSUQ3VFK2.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"0.8048000000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"4\",\"Instance Type\":\"g6.xlarge\",\"Memory\":\"16 GiB\",\"Storage\":\"1 x 250 GB NVMe SSD\",\"Network Performance\":\"Up to 10 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
   },
   {
@@ -6703,8 +6666,27 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"rateCode\":\"XMKUY5HX43BTVY62.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"63.2960000000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"192\",\"Instance Type\":\"p5en.48xlarge\",\"Memory\":\"2048 GiB\",\"Storage\":\"8 x 3840 NVMe SSD\",\"Network Performance\":\"3200 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
+  },
+  {
+   "provider": "aws",
+   "gpu": "h200",
+   "vram_gb": 141,
+   "usd_hr": 7.912,
+   "kind": "on-demand",
+   "min_gpus": 8,
+   "gpu_count_reported": true,
+   "instance": "p5e.48xlarge",
+   "vcpus": 192,
+   "ram_gib": 2048,
+   "ram_label": "2048 GiB",
+   "disk_label": "8 x 3840 GB SSD",
+   "region": "us-east-1",
+   "availability": "not-reported",
+   "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
+   "source_quote": "{\"rateCode\":\"S5ZY3CRXTR2X63QF.JRTCKXETXF.6YS6EN2CT7\",\"price\":\"63.2960000000\",\"Location\":\"US East (N. Virginia)\",\"Instance Family\":\"GPU instance\",\"vCPU\":\"192\",\"Instance Type\":\"p5e.48xlarge\",\"Memory\":\"2048 GiB\",\"Storage\":\"8 x 3840 GB SSD\",\"Network Performance\":\"3200 Gigabit\",\"plc:OperatingSystem\":\"Linux\",\"plc:InstanceFamily\":\"Accelerated Computing\",\"Operating System\":\"Linux\",\"Pre Installed S/W\":\"NA\",\"License Model\":\"No License required\"}"
   },
   {
    "provider": "aws",
@@ -6722,7 +6704,7 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://website.spot.ec2.aws.a2z.com/spot.js",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"size\":\"p4d.24xlarge\",\"valueColumns\":[{\"name\":\"linux\",\"prices\":{\"USD\":\"13.0667\"}},{\"name\":\"mswin\",\"prices\":{\"USD\":\"N/A*\"}}]}"
   },
   {
@@ -6741,7 +6723,7 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://website.spot.ec2.aws.a2z.com/spot.js",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"size\":\"p5.48xlarge\",\"valueColumns\":[{\"name\":\"linux\",\"prices\":{\"USD\":\"57.7618\"}},{\"name\":\"mswin\",\"prices\":{\"USD\":\"N/A*\"}}]}"
   },
   {
@@ -6760,7 +6742,7 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://website.spot.ec2.aws.a2z.com/spot.js",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"size\":\"g6.xlarge\",\"valueColumns\":[{\"name\":\"linux\",\"prices\":{\"USD\":\"0.105\"}},{\"name\":\"mswin\",\"prices\":{\"USD\":\"0.2686\"}}]}"
   },
   {
@@ -6779,7 +6761,7 @@
    "region": "us-east-1",
    "availability": "not-reported",
    "source_url": "https://website.spot.ec2.aws.a2z.com/spot.js",
-   "fetched_at": "2026-12-22T08:47:03.149Z",
+   "fetched_at": "2026-12-23T08:47:02.583Z",
    "source_quote": "{\"size\":\"g6.48xlarge\",\"valueColumns\":[{\"name\":\"linux\",\"prices\":{\"USD\":\"1.7596\"}},{\"name\":\"mswin\",\"prices\":{\"USD\":\"10.2104\"}}]}"
   },
   {
@@ -6793,7 +6775,7 @@
    "instance": "BM.GPU.L40S.4; bare metal, 4 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B109479 Compute - GPU - L40S: 3.5 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6807,7 +6789,7 @@
    "instance": "BM.GPU.MI300X.8; bare metal, 8 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B109485 OCI - Compute - GPU - MI300X: 6 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6821,7 +6803,7 @@
    "instance": "BM.GPU.H200.8; bare metal, 8 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B110519 OCI - Compute - GPU - H200: 10 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6835,7 +6817,7 @@
    "instance": "BM.GPU.B200.8; bare metal, 8 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B110978 OCI - Compute - GPU - B200: 14 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6849,7 +6831,7 @@
    "instance": "BM.GPU.GB200.4; bare metal, 4 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B110979 OCI - Compute - GPU - GB200: 16 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6863,7 +6845,7 @@
    "instance": "BM.GPU.MI355X.8; bare metal, 8 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B111758 OCI- Compute - GPU - MI355X: 8.6 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6877,7 +6859,7 @@
    "instance": "BM.GPU.GB300.4; bare metal, 4 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B112140 OCI - Compute - GPU - GB300: 18 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6891,7 +6873,7 @@
    "instance": "BM.GPU.B300.8; bare metal, 8 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B112237 Oracle Cloud Infrastructure - Compute - GPU - B300: 15 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6905,7 +6887,7 @@
    "instance": "BM.GPU.RTXPro.8; bare metal, 8 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B112613 OCI - Compute - GPU - RTX PRO 6000: 4.5 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6919,7 +6901,7 @@
    "instance": "VM.GPU3.1; virtual machine, 1 GPU; billed per second after the first minute",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B89734 Compute - GPU Standard - V2: 2.95 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6933,7 +6915,7 @@
    "instance": "BM.GPU.A100-v2.8; bare metal, 8 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B95907 Compute - GPU - A100 - v2: 4 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6947,7 +6929,7 @@
    "instance": "VM.GPU.A10.1; virtual machine, 1 GPU; billed per second after the first minute",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B95909 Compute - GPU - A10: 2 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6961,7 +6943,7 @@
    "instance": "BM.GPU.H100.8; bare metal, 8 GPUs; billed per second after the first hour",
    "availability": "not-reported",
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD",
-   "fetched_at": "2026-12-22T08:47:03.804Z",
+   "fetched_at": "2026-12-23T08:47:03.130Z",
    "source_quote": "B98415 Oracle Cloud Infrastructure - Compute - GPU - H100: 10 USD, GPU Per Hour, pay as you go"
   },
   {
@@ -6982,7 +6964,7 @@
    "region": "Helsinki, Finland",
    "availability": "not-reported",
    "source_url": "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/",
-   "fetched_at": "2026-12-22T08:47:03.153Z",
+   "fetched_at": "2026-12-23T08:47:02.905Z",
    "source_quote": "GEX45 for AI inference 1 Type € 214.00 per month, excl. VAT monthly € 0.3429 per hour, excl. VAT or hourly + € 209.00 one-time setup fee, excl. VAT 1x setup Specs 14 Cores ▪ Intel Core i5-13500 64 GB DDR4 RAM NVIDIA RTX PRO 4000 Blackwell SFF Edition ▪ 24 GB GDDR7 vRam ECC Details Configure | price file ROBOT_1768+ROBOT_1266 at HEL1: USD monthly 249.00, hourly 0.3990, setup 249.00"
   },
   {
@@ -7003,7 +6985,7 @@
    "region": "Helsinki, Finland",
    "availability": "not-reported",
    "source_url": "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/",
-   "fetched_at": "2026-12-22T08:47:03.153Z",
+   "fetched_at": "2026-12-23T08:47:02.905Z",
    "source_quote": "GEX63 for AI training 1 Type € 999.00 per month, excl. VAT monthly € 1.6009 per hour, excl. VAT or hourly + € 999.00 one-time setup fee, excl. VAT 1x setup Specs 20 Cores ▪ Intel Core Ultra 7 265 128 GB DDR5 RAM NVIDIA RTX PRO 6000 Blackwell Max-Q ▪ 96 GB GDDR7 vRam ECC Details Configure | price file ROBOT_1767+ROBOT_1266 at HEL1: USD monthly 1,199.00, hourly 1.9214, setup 1,199.00"
   },
   {
@@ -7024,7 +7006,7 @@
    "region": "Helsinki, Finland or Falkenstein, Germany",
    "availability": "not-reported",
    "source_url": "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/",
-   "fetched_at": "2026-12-22T08:47:03.153Z",
+   "fetched_at": "2026-12-23T08:47:02.905Z",
    "source_quote": "GEX131 for AI training & large data workloads 3 Types € 1,499.00 per month, excl. VAT from monthly € 2.4022 per hour, excl. VAT or hourly + € 1,499.00 one-time setup fee, excl. VAT 1x setup Specs 24 Cores ▪ Intel Xeon Gold 5412U from 256 GB DDR5 RAM ECC reg. NVIDIA RTX PRO 6000 Blackwell Max-Q ▪ 96 GB GDDR7 vRam ECC Details Configure | price file ROBOT_1747+ROBOT_1266 at HEL1: USD monthly 1,699.00, hourly 2.7227, setup 1,699.00"
   },
   {
@@ -7045,7 +7027,7 @@
    "region": "Helsinki, Finland",
    "availability": "not-reported",
    "source_url": "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/",
-   "fetched_at": "2026-12-22T08:47:03.153Z",
+   "fetched_at": "2026-12-23T08:47:02.905Z",
    "source_quote": "New GEX430 For demanding AI workloads 1 Type € 3,599.00 per month, excl. VAT monthly € 5.7676 per hour, excl. VAT or hourly + € 3,599.00 one-time setup fee, excl. VAT 1x setup Specs 24 Cores ▪ Intel Xeon Gold 5412U 128 GB DDR5 RAM ECC 4x NVIDIA RTX PRO 6000 Blackwell Max-Q ▪ 4x 96 GB GDDR7 vRam ECC Details Configure | price file ROBOT_1769+ROBOT_1266 at HEL1: USD monthly 4,199.00, hourly 6.7291, setup 4,199.00"
   },
   {
@@ -7055,7 +7037,7 @@
    "usd_hr": 2,
    "kind": "spot",
    "source_url": "https://www.together.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:02.992Z"
+   "fetched_at": "2026-12-23T08:47:02.755Z"
   },
   {
    "provider": "together",
@@ -7064,7 +7046,7 @@
    "usd_hr": 3.99,
    "kind": "on-demand",
    "source_url": "https://www.together.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:02.992Z"
+   "fetched_at": "2026-12-23T08:47:02.755Z"
   },
   {
    "provider": "together",
@@ -7073,7 +7055,7 @@
    "usd_hr": 3,
    "kind": "spot",
    "source_url": "https://www.together.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:02.992Z"
+   "fetched_at": "2026-12-23T08:47:02.755Z"
   },
   {
    "provider": "together",
@@ -7082,7 +7064,7 @@
    "usd_hr": 5.99,
    "kind": "on-demand",
    "source_url": "https://www.together.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:02.992Z"
+   "fetched_at": "2026-12-23T08:47:02.755Z"
   },
   {
    "provider": "together",
@@ -7091,7 +7073,7 @@
    "usd_hr": 4.65,
    "kind": "spot",
    "source_url": "https://www.together.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:02.992Z"
+   "fetched_at": "2026-12-23T08:47:02.755Z"
   },
   {
    "provider": "together",
@@ -7100,7 +7082,7 @@
    "usd_hr": 9.29,
    "kind": "on-demand",
    "source_url": "https://www.together.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:02.992Z"
+   "fetched_at": "2026-12-23T08:47:02.755Z"
   },
   {
    "provider": "together",
@@ -7109,7 +7091,7 @@
    "usd_hr": 5.75,
    "kind": "spot",
    "source_url": "https://www.together.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:02.992Z"
+   "fetched_at": "2026-12-23T08:47:02.755Z"
   },
   {
    "provider": "together",
@@ -7118,7 +7100,7 @@
    "usd_hr": 11.49,
    "kind": "on-demand",
    "source_url": "https://www.together.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:02.992Z"
+   "fetched_at": "2026-12-23T08:47:02.755Z"
   },
   {
    "provider": "together",
@@ -7127,7 +7109,7 @@
    "usd_hr": 11,
    "kind": "spot",
    "source_url": "https://www.together.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:02.992Z"
+   "fetched_at": "2026-12-23T08:47:02.755Z"
   },
   {
    "provider": "fal",
@@ -7136,7 +7118,7 @@
    "usd_hr": 12.99,
    "kind": "serverless",
    "source_url": "https://fal.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.951Z"
+   "fetched_at": "2026-12-23T08:47:03.631Z"
   },
   {
    "provider": "fal",
@@ -7145,7 +7127,7 @@
    "usd_hr": 9.99,
    "kind": "serverless",
    "source_url": "https://fal.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.951Z"
+   "fetched_at": "2026-12-23T08:47:03.631Z"
   },
   {
    "provider": "fal",
@@ -7154,7 +7136,7 @@
    "usd_hr": 7.99,
    "kind": "serverless",
    "source_url": "https://fal.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.951Z"
+   "fetched_at": "2026-12-23T08:47:03.631Z"
   },
   {
    "provider": "fal",
@@ -7163,7 +7145,7 @@
    "usd_hr": 6,
    "kind": "serverless",
    "source_url": "https://fal.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.951Z"
+   "fetched_at": "2026-12-23T08:47:03.631Z"
   },
   {
    "provider": "fal",
@@ -7172,7 +7154,7 @@
    "usd_hr": 4.5,
    "kind": "serverless",
    "source_url": "https://fal.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.951Z"
+   "fetched_at": "2026-12-23T08:47:03.631Z"
   },
   {
    "provider": "fal",
@@ -7181,7 +7163,7 @@
    "usd_hr": 4,
    "kind": "serverless",
    "source_url": "https://fal.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.951Z"
+   "fetched_at": "2026-12-23T08:47:03.631Z"
   },
   {
    "provider": "modal",
@@ -7190,7 +7172,7 @@
    "usd_hr": 8.9892,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7199,7 +7181,7 @@
    "usd_hr": 7.4916,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7208,7 +7190,7 @@
    "usd_hr": 4.9896,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7217,7 +7199,7 @@
    "usd_hr": 4.2912,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7226,7 +7208,7 @@
    "usd_hr": 3.3912,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7235,7 +7217,7 @@
    "usd_hr": 2.6892,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7244,7 +7226,7 @@
    "usd_hr": 2.1888,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7253,7 +7235,7 @@
    "usd_hr": 1.9908,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7262,7 +7244,7 @@
    "usd_hr": 0.9900000000000001,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7271,7 +7253,7 @@
    "usd_hr": 0.7415999999999999,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "modal",
@@ -7280,7 +7262,7 @@
    "usd_hr": 0.5399999999999999,
    "kind": "serverless",
    "source_url": "https://modal.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.600Z"
+   "fetched_at": "2026-12-23T08:47:03.436Z"
   },
   {
    "provider": "vultr",
@@ -7289,7 +7271,7 @@
    "usd_hr": 1.671,
    "kind": "on-demand",
    "source_url": "https://api.vultr.com/v2/plans?type=all&per_page=500",
-   "fetched_at": "2026-12-22T08:47:03.962Z",
+   "fetched_at": "2026-12-23T08:47:03.912Z",
    "min_gpus": 1,
    "availability": "out-of-stock",
    "source_quote": "Vultr plans API: vcg-l40s-16c-180g-48vram lists no location it can be deployed in"
@@ -7301,7 +7283,7 @@
    "usd_hr": 2.397,
    "kind": "on-demand",
    "source_url": "https://api.vultr.com/v2/plans?type=all&per_page=500",
-   "fetched_at": "2026-12-22T08:47:03.962Z",
+   "fetched_at": "2026-12-23T08:47:03.912Z",
    "min_gpus": 1,
    "availability": "out-of-stock",
    "source_quote": "Vultr plans API: vcg-a100-12c-120g-80vram lists no location it can be deployed in"
@@ -7313,11 +7295,10 @@
    "usd_hr": 1.712,
    "kind": "on-demand",
    "source_url": "https://api.vultr.com/v2/plans?type=all&per_page=500",
-   "fetched_at": "2026-12-22T08:47:03.962Z",
+   "fetched_at": "2026-12-23T08:47:03.912Z",
    "min_gpus": 1,
    "availability": "in-stock",
-   "region": "Los Angeles, United States",
-   "source_quote": "Vultr plans API: vcg-a40-24c-120g-48vram deployable in 1 location (lax)"
+   "source_quote": "Vultr plans API: vcg-a40-24c-120g-48vram deployable in 2 locations (lax, lhr)"
   },
   {
    "provider": "vultr",
@@ -7326,7 +7307,7 @@
    "usd_hr": 4.45,
    "kind": "on-demand",
    "source_url": "https://api.vultr.com/v2/plans?type=all&per_page=500",
-   "fetched_at": "2026-12-22T08:47:03.962Z",
+   "fetched_at": "2026-12-23T08:47:03.912Z",
    "min_gpus": 8,
    "availability": "out-of-stock",
    "source_quote": "Vultr plans API: vcg-h100-216c-1914gb-640vram lists no location it can be deployed in"
@@ -7338,7 +7319,7 @@
    "usd_hr": 3.2,
    "kind": "spot",
    "source_url": "https://api.vultr.com/v2/plans?type=all&per_page=500",
-   "fetched_at": "2026-12-22T08:47:03.962Z",
+   "fetched_at": "2026-12-23T08:47:03.912Z",
    "min_gpus": 8,
    "availability": "out-of-stock",
    "source_quote": "Vultr plans API: vcg-b200-248c-2826g-1536vram-roce lists no location it can be deployed in"
@@ -7350,7 +7331,7 @@
    "usd_hr": 8.49,
    "kind": "on-demand",
    "source_url": "https://api.vultr.com/v2/plans?type=all&per_page=500",
-   "fetched_at": "2026-12-22T08:47:03.962Z",
+   "fetched_at": "2026-12-23T08:47:03.912Z",
    "min_gpus": 8,
    "availability": "out-of-stock",
    "source_quote": "Vultr plans API: vcg-b200-248c-2826g-1536vram lists no location it can be deployed in"
@@ -7362,7 +7343,7 @@
    "usd_hr": 4.65,
    "kind": "on-demand",
    "source_url": "https://api.vultr.com/v2/plans?type=all&per_page=500",
-   "fetched_at": "2026-12-22T08:47:03.962Z",
+   "fetched_at": "2026-12-23T08:47:03.912Z",
    "min_gpus": 8,
    "availability": "out-of-stock",
    "source_quote": "Vultr plans API: vcg-mi325x-252c-2872g-1536vram lists no location it can be deployed in"
@@ -7374,7 +7355,7 @@
    "usd_hr": 7.19,
    "kind": "on-demand",
    "source_url": "https://api.vultr.com/v2/plans?type=all&per_page=500",
-   "fetched_at": "2026-12-22T08:47:03.962Z",
+   "fetched_at": "2026-12-23T08:47:03.912Z",
    "min_gpus": 8,
    "availability": "out-of-stock",
    "source_quote": "Vultr plans API: vcg-mi355x-252c-2872g-2304vram lists no location it can be deployed in"
@@ -7386,7 +7367,7 @@
    "usd_hr": 2.19,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7396,7 +7377,7 @@
    "usd_hr": 3.95,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7406,7 +7387,7 @@
    "usd_hr": 0.92,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7416,7 +7397,7 @@
    "usd_hr": 3.43,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7426,7 +7407,7 @@
    "usd_hr": 3.28,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 2
   },
   {
@@ -7436,7 +7417,7 @@
    "usd_hr": 3.1,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7446,7 +7427,7 @@
    "usd_hr": 1.42,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7456,7 +7437,7 @@
    "usd_hr": 1.39,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7466,7 +7447,7 @@
    "usd_hr": 0.97,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7476,7 +7457,7 @@
    "usd_hr": 0.88,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7486,7 +7467,7 @@
    "usd_hr": 0.79,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7496,7 +7477,7 @@
    "usd_hr": 0.57,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7506,7 +7487,7 @@
    "usd_hr": 0.44,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7516,7 +7497,7 @@
    "usd_hr": 0.36,
    "kind": "on-demand",
    "source_url": "https://massedcompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.843Z",
+   "fetched_at": "2026-12-23T08:47:03.798Z",
    "min_gpus": 1
   },
   {
@@ -7526,7 +7507,7 @@
    "usd_hr": 0.25,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7535,7 +7516,7 @@
    "usd_hr": 0.16,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7544,7 +7525,7 @@
    "usd_hr": 0.15,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7553,7 +7534,7 @@
    "usd_hr": 0.1,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7562,7 +7543,7 @@
    "usd_hr": 0.11,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7571,7 +7552,7 @@
    "usd_hr": 0.09,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7580,7 +7561,7 @@
    "usd_hr": 0.1,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7589,7 +7570,7 @@
    "usd_hr": 0.1,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7598,7 +7579,7 @@
    "usd_hr": 0.09,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7607,7 +7588,7 @@
    "usd_hr": 0.08,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7616,7 +7597,7 @@
    "usd_hr": 0.08,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7625,7 +7606,7 @@
    "usd_hr": 0.08,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7634,7 +7615,7 @@
    "usd_hr": 0.07,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7643,7 +7624,7 @@
    "usd_hr": 0.07,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7652,7 +7633,7 @@
    "usd_hr": 0.06,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7661,7 +7642,7 @@
    "usd_hr": 0.08,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "salad",
@@ -7670,7 +7651,7 @@
    "usd_hr": 0.065,
    "kind": "community",
    "source_url": "https://salad.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.565Z"
+   "fetched_at": "2026-12-23T08:47:03.344Z"
   },
   {
    "provider": "replicate",
@@ -7679,7 +7660,7 @@
    "usd_hr": 5.04,
    "kind": "serverless",
    "source_url": "https://replicate.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.965Z"
+   "fetched_at": "2026-12-23T08:47:03.528Z"
   },
   {
    "provider": "replicate",
@@ -7688,7 +7669,7 @@
    "usd_hr": 5.49,
    "kind": "serverless",
    "source_url": "https://replicate.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.965Z"
+   "fetched_at": "2026-12-23T08:47:03.528Z"
   },
   {
    "provider": "replicate",
@@ -7697,7 +7678,7 @@
    "usd_hr": 3.51,
    "kind": "serverless",
    "source_url": "https://replicate.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.965Z"
+   "fetched_at": "2026-12-23T08:47:03.528Z"
   },
   {
    "provider": "replicate",
@@ -7706,7 +7687,7 @@
    "usd_hr": 0.81,
    "kind": "serverless",
    "source_url": "https://replicate.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.965Z"
+   "fetched_at": "2026-12-23T08:47:03.528Z"
   },
   {
    "provider": "replicate",
@@ -7715,7 +7696,7 @@
    "usd_hr": 5.49,
    "kind": "serverless",
    "source_url": "https://replicate.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.965Z"
+   "fetched_at": "2026-12-23T08:47:03.528Z"
   },
   {
    "provider": "fireworks",
@@ -7724,7 +7705,7 @@
    "usd_hr": 8,
    "kind": "serverless",
    "source_url": "https://fireworks.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.453Z"
+   "fetched_at": "2026-12-23T08:47:03.207Z"
   },
   {
    "provider": "fireworks",
@@ -7733,7 +7714,7 @@
    "usd_hr": 8,
    "kind": "serverless",
    "source_url": "https://fireworks.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.453Z"
+   "fetched_at": "2026-12-23T08:47:03.207Z"
   },
   {
    "provider": "fireworks",
@@ -7742,7 +7723,7 @@
    "usd_hr": 13,
    "kind": "serverless",
    "source_url": "https://fireworks.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.453Z"
+   "fetched_at": "2026-12-23T08:47:03.207Z"
   },
   {
    "provider": "fireworks",
@@ -7751,7 +7732,7 @@
    "usd_hr": 15,
    "kind": "serverless",
    "source_url": "https://fireworks.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.453Z"
+   "fetched_at": "2026-12-23T08:47:03.207Z"
   },
   {
    "provider": "fireworks",
@@ -7760,7 +7741,7 @@
    "usd_hr": 20,
    "kind": "serverless",
    "source_url": "https://fireworks.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.453Z"
+   "fetched_at": "2026-12-23T08:47:03.207Z"
   },
   {
    "provider": "baseten",
@@ -7769,7 +7750,7 @@
    "usd_hr": 1.7,
    "kind": "serverless",
    "source_url": "https://www.baseten.co/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.508Z"
+   "fetched_at": "2026-12-23T08:47:03.275Z"
   },
   {
    "provider": "baseten",
@@ -7778,7 +7759,7 @@
    "usd_hr": 1.2072,
    "kind": "serverless",
    "source_url": "https://www.baseten.co/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.508Z"
+   "fetched_at": "2026-12-23T08:47:03.275Z"
   },
   {
    "provider": "baseten",
@@ -7787,7 +7768,7 @@
    "usd_hr": 6.5,
    "kind": "serverless",
    "source_url": "https://www.baseten.co/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.508Z"
+   "fetched_at": "2026-12-23T08:47:03.275Z"
   },
   {
    "provider": "baseten",
@@ -7796,7 +7777,7 @@
    "usd_hr": 9.98,
    "kind": "serverless",
    "source_url": "https://www.baseten.co/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.508Z"
+   "fetched_at": "2026-12-23T08:47:03.275Z"
   },
   {
    "provider": "baseten",
@@ -7805,7 +7786,7 @@
    "usd_hr": 15,
    "kind": "serverless",
    "source_url": "https://www.baseten.co/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.508Z"
+   "fetched_at": "2026-12-23T08:47:03.275Z"
   },
   {
    "provider": "baseten",
@@ -7814,7 +7795,7 @@
    "usd_hr": 19,
    "kind": "serverless",
    "source_url": "https://www.baseten.co/pricing/",
-   "fetched_at": "2026-12-22T08:47:03.508Z"
+   "fetched_at": "2026-12-23T08:47:03.275Z"
   },
   {
    "provider": "digitalocean",
@@ -7823,13 +7804,13 @@
    "usd_hr": 4.41,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-h100x1-80gb",
    "vcpus": 20,
    "ram_label": "240 GiB RAM",
-   "source_quote": "\":{\"__html\":\"$24\"}}],[\"$\",\"$L2a\",null,{\"data\":{\"plans\":[{\"memory\":240,\"cpus\":20,\"gpu\":{\"memory\":80},\"disk\":{\"boot\":720,\"scratch\":5120},\"network\":{\"throughput\":10,\"public\":10,\"private\":25},\"slug\":\"gpu-h100x1-80gb\",\"description\":\"NVIDIA HGX H100\",\"architecture\":\"Hopper\",\"price\":{\"transferQuota\":15000,\"hourly\":4.41"
+   "source_quote": "\":{\"__html\":\"$38\"}}],[\"$\",\"$L3e\",null,{\"data\":{\"plans\":[{\"memory\":240,\"cpus\":20,\"gpu\":{\"memory\":80},\"disk\":{\"boot\":720,\"scratch\":5120},\"network\":{\"throughput\":10,\"public\":10,\"private\":25},\"slug\":\"gpu-h100x1-80gb\",\"description\":\"NVIDIA HGX H100\",\"architecture\":\"Hopper\",\"price\":{\"transferQuota\":15000,\"hourly\":4.41"
   },
   {
    "provider": "digitalocean",
@@ -7838,7 +7819,7 @@
    "usd_hr": 4.41,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-h100x8-640gb",
@@ -7854,7 +7835,7 @@
    "usd_hr": 4.47,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-h200x1-141gb",
@@ -7869,7 +7850,7 @@
    "usd_hr": 4.47,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-h200x8-1920gb",
@@ -7885,7 +7866,7 @@
    "usd_hr": 11.19,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-b300x1-288gb",
@@ -7900,7 +7881,7 @@
    "usd_hr": 11.19,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-b300x8-2304gb",
@@ -7916,7 +7897,7 @@
    "usd_hr": 0.76,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-rtx4000x1-20gb",
@@ -7931,7 +7912,7 @@
    "usd_hr": 1.57,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-rtx6000x1-48gb",
@@ -7946,7 +7927,7 @@
    "usd_hr": 1.57,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "NVIDIA L40S 1x",
@@ -7961,7 +7942,7 @@
    "usd_hr": 2.59,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-mi300x1-192gb",
@@ -7976,7 +7957,7 @@
    "usd_hr": 2.59,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-mi300x8-1536gb",
@@ -7992,7 +7973,7 @@
    "usd_hr": 3.8,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-mi325x1-256gb",
@@ -8007,7 +7988,7 @@
    "usd_hr": 3.8,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-mi325x8-2048gb",
@@ -8023,7 +8004,7 @@
    "usd_hr": 6.16,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-mi350x1-288gb",
@@ -8038,7 +8019,7 @@
    "usd_hr": 6.16,
    "kind": "on-demand",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "fetched_at": "2026-12-22T08:47:03.291Z",
+   "fetched_at": "2026-12-23T08:47:02.917Z",
    "availability": "not-reported",
    "gpu_count_reported": true,
    "instance": "gpu-mi350x8-2048gb",
@@ -8054,7 +8035,7 @@
    "usd_hr": 8,
    "kind": "on-demand",
    "source_url": "https://www.gmicloud.ai/en/pricing",
-   "fetched_at": "2026-12-22T08:47:03.220Z"
+   "fetched_at": "2026-12-23T08:47:03.129Z"
   },
   {
    "provider": "gmicloud",
@@ -8063,7 +8044,7 @@
    "usd_hr": 2.6,
    "kind": "on-demand",
    "source_url": "https://www.gmicloud.ai/en/pricing",
-   "fetched_at": "2026-12-22T08:47:03.220Z"
+   "fetched_at": "2026-12-23T08:47:03.129Z"
   },
   {
    "provider": "gmicloud",
@@ -8072,7 +8053,7 @@
    "usd_hr": 3.2,
    "kind": "on-demand",
    "source_url": "https://www.gmicloud.ai/en/pricing",
-   "fetched_at": "2026-12-22T08:47:03.220Z"
+   "fetched_at": "2026-12-23T08:47:03.129Z"
   },
   {
    "provider": "gmicloud",
@@ -8081,7 +8062,7 @@
    "usd_hr": 5,
    "kind": "on-demand",
    "source_url": "https://www.gmicloud.ai/en/pricing",
-   "fetched_at": "2026-12-22T08:47:03.220Z"
+   "fetched_at": "2026-12-23T08:47:03.129Z"
   },
   {
    "provider": "cerebrium",
@@ -8090,7 +8071,7 @@
    "usd_hr": 0.5904,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "cerebrium",
@@ -8099,7 +8080,7 @@
    "usd_hr": 0.7992,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "cerebrium",
@@ -8108,7 +8089,7 @@
    "usd_hr": 1.1016,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "cerebrium",
@@ -8117,7 +8098,7 @@
    "usd_hr": 1.998,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "cerebrium",
@@ -8126,7 +8107,7 @@
    "usd_hr": 1.9512,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "cerebrium",
@@ -8135,7 +8116,7 @@
    "usd_hr": 2.0988,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "cerebrium",
@@ -8144,7 +8125,7 @@
    "usd_hr": 3.3984,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "cerebrium",
@@ -8153,7 +8134,7 @@
    "usd_hr": 4.1976,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "cerebrium",
@@ -8162,7 +8143,7 @@
    "usd_hr": 6.012,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "cerebrium",
@@ -8171,7 +8152,7 @@
    "usd_hr": 2.4984,
    "kind": "serverless",
    "source_url": "https://www.cerebrium.ai/pricing",
-   "fetched_at": "2026-12-22T08:47:03.670Z"
+   "fetched_at": "2026-12-23T08:47:04.117Z"
   },
   {
    "provider": "koyeb",
@@ -8180,7 +8161,7 @@
    "usd_hr": 0.5,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "koyeb",
@@ -8189,7 +8170,7 @@
    "usd_hr": 0.7,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "koyeb",
@@ -8198,7 +8179,7 @@
    "usd_hr": 0.75,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "koyeb",
@@ -8207,7 +8188,7 @@
    "usd_hr": 1.2,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "koyeb",
@@ -8216,7 +8197,7 @@
    "usd_hr": 1.6,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "koyeb",
@@ -8225,7 +8206,7 @@
    "usd_hr": 2.15,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "koyeb",
@@ -8234,7 +8215,7 @@
    "usd_hr": 2.2,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "koyeb",
@@ -8243,7 +8224,7 @@
    "usd_hr": 2.5,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "koyeb",
@@ -8252,7 +8233,7 @@
    "usd_hr": 3,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "koyeb",
@@ -8261,7 +8242,7 @@
    "usd_hr": 5.5,
    "kind": "serverless",
    "source_url": "https://www.koyeb.com/pricing",
-   "fetched_at": "2026-12-22T08:47:03.175Z"
+   "fetched_at": "2026-12-23T08:47:03.234Z"
   },
   {
    "provider": "thundercompute",
@@ -8270,7 +8251,7 @@
    "usd_hr": 0.35,
    "kind": "on-demand",
    "source_url": "https://www.thundercompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:02.964Z",
+   "fetched_at": "2026-12-23T08:47:02.925Z",
    "min_gpus": 1,
    "gpu_count_reported": true
   },
@@ -8281,7 +8262,7 @@
    "usd_hr": 0.79,
    "kind": "on-demand",
    "source_url": "https://www.thundercompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:02.964Z",
+   "fetched_at": "2026-12-23T08:47:02.925Z",
    "min_gpus": 1,
    "gpu_count_reported": true
   },
@@ -8292,7 +8273,7 @@
    "usd_hr": 1.09,
    "kind": "on-demand",
    "source_url": "https://www.thundercompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:02.964Z",
+   "fetched_at": "2026-12-23T08:47:02.925Z",
    "min_gpus": 1,
    "gpu_count_reported": true
   },
@@ -8303,7 +8284,7 @@
    "usd_hr": 3.2,
    "kind": "on-demand",
    "source_url": "https://www.thundercompute.com/pricing",
-   "fetched_at": "2026-12-22T08:47:02.964Z",
+   "fetched_at": "2026-12-23T08:47:02.925Z",
    "min_gpus": 1,
    "gpu_count_reported": true
   },
@@ -8314,7 +8295,7 @@
    "usd_hr": 3.37,
    "kind": "on-demand",
    "source_url": "https://www.latitude.sh/pricing",
-   "fetched_at": "2026-12-22T08:47:02.886Z",
+   "fetched_at": "2026-12-23T08:47:02.887Z",
    "instance": "g3-h100-small",
    "gpu_count_reported": true,
    "availability": "out-of-stock",
@@ -8329,7 +8310,7 @@
    "usd_hr": 6,
    "kind": "on-demand",
    "source_url": "https://www.latitude.sh/pricing",
-   "fetched_at": "2026-12-22T08:47:02.886Z",
+   "fetched_at": "2026-12-23T08:47:02.887Z",
    "instance": "g4-rtx6kpro-large",
    "gpu_count_reported": true,
    "availability": "out-of-stock",
@@ -8345,7 +8326,7 @@
    "usd_hr": 16,
    "kind": "on-demand",
    "source_url": "https://www.latitude.sh/pricing",
-   "fetched_at": "2026-12-22T08:47:02.886Z",
+   "fetched_at": "2026-12-23T08:47:02.887Z",
    "instance": "g4-b300-large",
    "gpu_count_reported": true,
    "availability": "out-of-stock",
@@ -8361,7 +8342,7 @@
    "usd_hr": 1.7083333333333333,
    "kind": "reserved",
    "source_url": "https://www.latitude.sh/pricing",
-   "fetched_at": "2026-12-22T08:47:02.886Z",
+   "fetched_at": "2026-12-23T08:47:02.887Z",
    "instance": "g3-h100-small",
    "gpu_count_reported": true,
    "availability": "out-of-stock",
@@ -8381,7 +8362,7 @@
    "usd_hr": 1.1794520547945206,
    "kind": "reserved",
    "source_url": "https://www.latitude.sh/pricing",
-   "fetched_at": "2026-12-22T08:47:02.886Z",
+   "fetched_at": "2026-12-23T08:47:02.887Z",
    "instance": "g3-h100-small",
    "gpu_count_reported": true,
    "availability": "out-of-stock",
@@ -8401,7 +8382,7 @@
    "usd_hr": 3.0416666666666665,
    "kind": "reserved",
    "source_url": "https://www.latitude.sh/pricing",
-   "fetched_at": "2026-12-22T08:47:02.886Z",
+   "fetched_at": "2026-12-23T08:47:02.887Z",
    "instance": "g4-rtx6kpro-large",
    "gpu_count_reported": true,
    "availability": "out-of-stock",
@@ -8422,7 +8403,7 @@
    "usd_hr": 2.1,
    "kind": "reserved",
    "source_url": "https://www.latitude.sh/pricing",
-   "fetched_at": "2026-12-22T08:47:02.886Z",
+   "fetched_at": "2026-12-23T08:47:02.887Z",
    "instance": "g4-rtx6kpro-large",
    "gpu_count_reported": true,
    "availability": "out-of-stock",
@@ -8443,7 +8424,7 @@
    "usd_hr": 8.11111111111111,
    "kind": "reserved",
    "source_url": "https://www.latitude.sh/pricing",
-   "fetched_at": "2026-12-22T08:47:02.886Z",
+   "fetched_at": "2026-12-23T08:47:02.887Z",
    "instance": "g4-b300-large",
    "gpu_count_reported": true,
    "availability": "out-of-stock",
@@ -8464,7 +8445,7 @@
    "usd_hr": 5.6,
    "kind": "reserved",
    "source_url": "https://www.latitude.sh/pricing",
-   "fetched_at": "2026-12-22T08:47:02.886Z",
+   "fetched_at": "2026-12-23T08:47:02.887Z",
    "instance": "g4-b300-large",
    "gpu_count_reported": true,
    "availability": "out-of-stock",
@@ -8485,26 +8466,26 @@
    "usd_hr": 2.99,
    "kind": "on-demand",
    "source_url": "https://hotaisle.xyz/pricing",
-   "fetched_at": "2026-12-22T08:47:02.857Z"
+   "fetched_at": "2026-12-23T08:47:02.854Z"
   },
   {
    "provider": "scaleway",
    "gpu": "l4",
    "vram_gb": 24,
-   "usd_hr": 0.8432,
+   "usd_hr": 0.8418,
    "kind": "on-demand",
    "source_url": "https://www.scaleway.com/en/pricing/gpu/",
-   "fetched_at": "2026-12-22T08:47:04.135Z",
+   "fetched_at": "2026-12-23T08:47:03.982Z",
    "region": "Paris, France"
   },
   {
    "provider": "scaleway",
    "gpu": "b300",
    "vram_gb": 288,
-   "usd_hr": 8.0303,
+   "usd_hr": 8.0175,
    "kind": "on-demand",
    "source_url": "https://www.scaleway.com/en/pricing/gpu/",
-   "fetched_at": "2026-12-22T08:47:04.135Z",
+   "fetched_at": "2026-12-23T08:47:03.982Z",
    "region": "Paris, France",
    "min_gpus": 8
   },
@@ -8512,10 +8493,10 @@
    "provider": "scaleway",
    "gpu": "h100-sxm",
    "vram_gb": 80,
-   "usd_hr": 3.3902,
+   "usd_hr": 3.3848,
    "kind": "on-demand",
    "source_url": "https://www.scaleway.com/en/pricing/gpu/",
-   "fetched_at": "2026-12-22T08:47:04.135Z",
+   "fetched_at": "2026-12-23T08:47:03.982Z",
    "region": "Paris, France",
    "min_gpus": 8
   },
@@ -8523,20 +8504,20 @@
    "provider": "scaleway",
    "gpu": "h100",
    "vram_gb": 80,
-   "usd_hr": 3.0692,
+   "usd_hr": 3.0643,
    "kind": "on-demand",
    "source_url": "https://www.scaleway.com/en/pricing/gpu/",
-   "fetched_at": "2026-12-22T08:47:04.135Z",
+   "fetched_at": "2026-12-23T08:47:03.982Z",
    "region": "Paris, France"
   },
   {
    "provider": "scaleway",
    "gpu": "l40s",
    "vram_gb": 48,
-   "usd_hr": 1.5738,
+   "usd_hr": 1.5713,
    "kind": "on-demand",
    "source_url": "https://www.scaleway.com/en/pricing/gpu/",
-   "fetched_at": "2026-12-22T08:47:04.135Z",
+   "fetched_at": "2026-12-23T08:47:03.982Z",
    "region": "Paris, France"
   },
   {
@@ -8546,7 +8527,7 @@
    "usd_hr": 2.9339079999999997,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8556,7 +8537,7 @@
    "usd_hr": 21.5,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8566,7 +8547,7 @@
    "usd_hr": 0.5139,
    "kind": "spot",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8576,7 +8557,7 @@
    "usd_hr": 0.21,
    "kind": "spot",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8586,7 +8567,7 @@
    "usd_hr": 16.11,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8596,7 +8577,7 @@
    "usd_hr": 1.7603,
    "kind": "spot",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8606,7 +8587,7 @@
    "usd_hr": 1.4843,
    "kind": "spot",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8616,7 +8597,7 @@
    "usd_hr": 9.31174,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8626,7 +8607,7 @@
    "usd_hr": 5.586,
    "kind": "spot",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8636,7 +8617,7 @@
    "usd_hr": 5.822,
    "kind": "spot",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8646,7 +8627,7 @@
    "usd_hr": 9.796550569,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8656,7 +8637,7 @@
    "usd_hr": 5.4496,
    "kind": "spot",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8666,7 +8647,7 @@
    "usd_hr": 0.35,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8676,7 +8657,7 @@
    "usd_hr": 0.560040239,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8686,7 +8667,7 @@
    "usd_hr": 0.3352,
    "kind": "spot",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8696,7 +8677,7 @@
    "usd_hr": 1.09565,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8706,7 +8687,7 @@
    "usd_hr": 2.48,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8716,7 +8697,7 @@
    "usd_hr": 2.3568,
    "kind": "spot",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   },
   {
@@ -8726,22 +8707,23 @@
    "usd_hr": 3.92808,
    "kind": "on-demand",
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
-   "fetched_at": "2026-12-22T08:47:02.537Z",
+   "fetched_at": "2026-12-23T08:47:02.413Z",
    "region": "us-central1"
   }
  ],
  "providers": {
   "daytona": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:02.878Z",
+   "last_verified": "2026-12-23T08:47:02.755Z",
    "stale": false,
    "source_url": "https://billing.app.daytona.io/gpu-pricing"
   },
   "lium": {
-   "ok": true,
+   "ok": false,
    "last_verified": "2026-12-22T08:46:08.403Z",
-   "stale": false,
-   "source_url": "https://lium.io/api/public/v1/nodes"
+   "stale": true,
+   "source_url": "https://lium.io/api/public/v1/nodes",
+   "error": "lium nodes feed matched 0 valid rentable offers"
   },
   "impossiblecloud": {
    "ok": false,
@@ -8752,13 +8734,13 @@
   },
   "synteq": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.328Z",
+   "last_verified": "2026-12-23T08:47:03.366Z",
    "stale": false,
    "source_url": "https://synteq.com/api/catalog/vps"
   },
   "hyperai": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.777Z",
+   "last_verified": "2026-12-23T08:47:05.643Z",
    "stale": false,
    "source_url": "https://hyper.ai/en/pricing"
   },
@@ -8778,13 +8760,13 @@
   },
   "runpod": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.514Z",
+   "last_verified": "2026-12-23T08:47:03.668Z",
    "stale": false,
    "source_url": "https://www.runpod.io/pricing"
   },
   "lambda": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:02.929Z",
+   "last_verified": "2026-12-23T08:47:03.033Z",
    "stale": false,
    "source_url": "https://lambda.ai/instances"
   },
@@ -8804,19 +8786,19 @@
   },
   "nebius": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:02.806Z",
+   "last_verified": "2026-12-23T08:47:02.718Z",
    "stale": false,
    "source_url": "https://docs.nebius.com/compute/resources/pricing"
   },
   "datacrunch": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:02.952Z",
+   "last_verified": "2026-12-23T08:47:03.193Z",
    "stale": false,
    "source_url": "https://datacrunch.io/pricing"
   },
   "voltagepark": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.102Z",
+   "last_verified": "2026-12-23T08:47:03.089Z",
    "stale": false,
    "source_url": "https://support.voltagepark.com/article/example-deploying-gpt-oss-on-voltage-park"
   },
@@ -8829,73 +8811,73 @@
   },
   "jarvislabs": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.234Z",
+   "last_verified": "2026-12-23T08:47:02.732Z",
    "stale": false,
    "source_url": "https://jarvislabs.ai/pricing"
   },
   "ovh": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.345Z",
+   "last_verified": "2026-12-23T08:47:02.881Z",
    "stale": false,
    "source_url": "https://www.ovhcloud.com/en/public-cloud/prices/"
   },
   "spheron": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.266Z",
+   "last_verified": "2026-12-23T08:47:02.855Z",
    "stale": false,
    "source_url": "https://www.spheron.network/pricing/"
   },
   "azure": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:04.701Z",
+   "last_verified": "2026-12-23T08:47:03.416Z",
    "stale": false,
    "source_url": "https://prices.azure.com/api/retail/prices"
   },
   "aws": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.149Z",
+   "last_verified": "2026-12-23T08:47:02.583Z",
    "stale": false,
    "source_url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json"
   },
   "oracle": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.804Z",
+   "last_verified": "2026-12-23T08:47:03.130Z",
    "stale": false,
    "source_url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD"
   },
   "hetzner": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.153Z",
+   "last_verified": "2026-12-23T08:47:02.905Z",
    "stale": false,
    "source_url": "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/"
   },
   "together": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:02.992Z",
+   "last_verified": "2026-12-23T08:47:02.755Z",
    "stale": false,
    "source_url": "https://www.together.ai/pricing"
   },
   "fal": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.951Z",
+   "last_verified": "2026-12-23T08:47:03.631Z",
    "stale": false,
    "source_url": "https://fal.ai/pricing"
   },
   "modal": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.600Z",
+   "last_verified": "2026-12-23T08:47:03.436Z",
    "stale": false,
    "source_url": "https://modal.com/pricing"
   },
   "vultr": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.962Z",
+   "last_verified": "2026-12-23T08:47:03.912Z",
    "stale": false,
    "source_url": "https://www.vultr.com/pricing/"
   },
   "massedcompute": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.843Z",
+   "last_verified": "2026-12-23T08:47:03.798Z",
    "stale": false,
    "source_url": "https://massedcompute.com/pricing"
   },
@@ -8908,37 +8890,37 @@
   },
   "salad": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.565Z",
+   "last_verified": "2026-12-23T08:47:03.344Z",
    "stale": false,
    "source_url": "https://salad.com/pricing"
   },
   "replicate": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.965Z",
+   "last_verified": "2026-12-23T08:47:03.528Z",
    "stale": false,
    "source_url": "https://replicate.com/pricing"
   },
   "fireworks": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.453Z",
+   "last_verified": "2026-12-23T08:47:03.207Z",
    "stale": false,
    "source_url": "https://fireworks.ai/pricing"
   },
   "baseten": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.508Z",
+   "last_verified": "2026-12-23T08:47:03.275Z",
    "stale": false,
    "source_url": "https://www.baseten.co/pricing/"
   },
   "digitalocean": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.291Z",
+   "last_verified": "2026-12-23T08:47:02.917Z",
    "stale": false,
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets"
   },
   "gmicloud": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.220Z",
+   "last_verified": "2026-12-23T08:47:03.129Z",
    "stale": false,
    "source_url": "https://www.gmicloud.ai/en/pricing"
   },
@@ -8951,52 +8933,53 @@
   },
   "cerebrium": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.670Z",
+   "last_verified": "2026-12-23T08:47:04.117Z",
    "stale": false,
    "source_url": "https://www.cerebrium.ai/pricing"
   },
   "koyeb": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:03.175Z",
+   "last_verified": "2026-12-23T08:47:03.234Z",
    "stale": false,
    "source_url": "https://www.koyeb.com/pricing"
   },
   "thundercompute": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:02.964Z",
+   "last_verified": "2026-12-23T08:47:02.925Z",
    "stale": false,
    "source_url": "https://www.thundercompute.com/pricing"
   },
   "latitude": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:02.886Z",
+   "last_verified": "2026-12-23T08:47:02.887Z",
    "stale": false,
    "source_url": "https://www.latitude.sh/pricing"
   },
   "hotaisle": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:02.857Z",
+   "last_verified": "2026-12-23T08:47:02.854Z",
    "stale": false,
    "source_url": "https://hotaisle.xyz/pricing"
   },
   "scaleway": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:04.135Z",
+   "last_verified": "2026-12-23T08:47:03.982Z",
    "stale": false,
    "source_url": "https://www.scaleway.com/en/pricing/gpu/"
   },
   "gcp": {
    "ok": true,
-   "last_verified": "2026-12-22T08:47:02.537Z",
+   "last_verified": "2026-12-23T08:47:02.413Z",
    "stale": false,
    "source_url": "https://cloud.google.com/products/compute/gpus-pricing?hl=en"
   }
  },
  "meta": {
   "provider_count": 42,
-  "ok_count": 34,
-  "stale_count": 8,
+  "ok_count": 33,
+  "stale_count": 9,
   "stale_providers": [
+   "lium",
    "impossiblecloud",
    "runcrate",
    "gpuwerk",
@@ -9007,58 +8990,6 @@
    "primeintellect"
   ],
   "unknown_skus": [
-   {
-    "provider": "lium",
-    "name": "RTX 4080 SUPER 32GB"
-   },
-   {
-    "provider": "lium",
-    "name": "GTX 1060"
-   },
-   {
-    "provider": "lium",
-    "name": "RTX 5060 Ti"
-   },
-   {
-    "provider": "lium",
-    "name": "RTX 6000D"
-   },
-   {
-    "provider": "lium",
-    "name": "GTX 1080"
-   },
-   {
-    "provider": "lium",
-    "name": "RTX 3070 Ti"
-   },
-   {
-    "provider": "lium",
-    "name": "RTX PRO 2000 Blackwell"
-   },
-   {
-    "provider": "lium",
-    "name": "GTX 1660 SUPER"
-   },
-   {
-    "provider": "lium",
-    "name": "GTX 1660 Ti"
-   },
-   {
-    "provider": "lium",
-    "name": "RTX 3060"
-   },
-   {
-    "provider": "lium",
-    "name": "RTX 4060 Ti"
-   },
-   {
-    "provider": "lium",
-    "name": "RTX 4080 32GB"
-   },
-   {
-    "provider": "lium",
-    "name": "RTX 2080 Ti 22GB"
-   },
    {
     "provider": "baseten",
     "name": "RTX-PRO-6000"
